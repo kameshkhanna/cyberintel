@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-11-28T07:47:10.215392+00:00",
+  "updated_at": "2026-11-28T20:02:22.957456+00:00",
   "articles": [
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-28T17:45:59+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-28T15:32:49+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "The Hacker News",
+      "published_at": "2026-11-28T08:08:11+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -177,13 +198,6 @@
       "category": "Cyber news"
     },
     {
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-26T17:15:27+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
       "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
       "source": "SecurityWeek",
@@ -196,13 +210,6 @@
       "source": "CIS Advisories",
       "published_at": "2026-11-26T16:40:54+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-26T15:23:28+00:00",
-      "category": "Malware"
     },
     {
       "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
@@ -329,13 +336,6 @@
       "source": "The Hacker News",
       "published_at": "2026-11-25T11:23:26+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-      "source": "The Hacker News",
-      "published_at": "2026-11-25T10:43:07+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "AutomationDirect C-More EA9 Programming Software",
@@ -560,31 +560,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-11-28T07:47:10.215392+00:00"
+      "last_success_at": "2026-11-28T20:02:22.957456+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-11-28T07:47:10.215392+00:00"
+      "last_success_at": "2026-11-28T20:02:22.957456+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-11-28T07:47:10.215392+00:00"
+      "last_success_at": "2026-11-28T20:02:22.957456+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-11-28T07:47:10.215392+00:00"
+      "last_success_at": "2026-11-28T20:02:22.957456+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-11-28T07:47:10.215392+00:00"
+      "last_success_at": "2026-11-28T20:02:22.957456+00:00"
     }
   ]
 }
