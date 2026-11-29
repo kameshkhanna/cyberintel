@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-11-29T07:26:15.699688+00:00",
+  "updated_at": "2026-11-29T20:31:14.031503+00:00",
   "articles": [
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-29T15:16:42+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-29T14:20:29+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "source": "SecurityWeek",
+      "published_at": "2026-11-29T08:30:58+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "College Board confirms data breach after unauthorized password changes",
       "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -177,24 +198,10 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-26T21:06:22+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
       "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
       "source": "The Hacker News",
       "published_at": "2026-11-26T19:39:57+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-26T17:58:42+00:00",
       "category": "Cyber news"
     },
     {
@@ -280,13 +287,6 @@
       "source": "The Hacker News",
       "published_at": "2026-11-26T03:48:52+00:00",
       "category": "Malware"
-    },
-    {
-      "title": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
-      "url": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-      "source": "SecurityWeek",
-      "published_at": "2026-11-25T15:27:36+00:00",
-      "category": "Vulnerabilities"
     },
     {
       "title": "Multiple Vulnerabilities in VMware Products Could Allow for Arbitrary Code Execution",
@@ -560,31 +560,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-11-29T07:26:15.699688+00:00"
+      "last_success_at": "2026-11-29T20:31:14.031503+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-11-29T07:26:15.699688+00:00"
+      "last_success_at": "2026-11-29T20:31:14.031503+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-11-29T07:26:15.699688+00:00"
+      "last_success_at": "2026-11-29T20:31:14.031503+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-11-29T07:26:15.699688+00:00"
+      "last_success_at": "2026-11-29T20:31:14.031503+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-11-29T07:26:15.699688+00:00"
+      "last_success_at": "2026-11-29T20:31:14.031503+00:00"
     }
   ]
 }
