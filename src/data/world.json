@@ -1,6 +1,209 @@
 {
-  "updated_at": "2026-12-02T02:25:06.210120+00:00",
+  "updated_at": "2026-12-03T07:16:27.191637+00:00",
   "articles": [
+    {
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-03T05:44:47+00:00",
+      "category": "Threat actors"
+    },
+    {
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T22:32:39+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T21:06:22+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T20:57:23+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T19:30:57+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T19:28:48+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T17:18:56+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T16:06:23+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-02T15:30:43+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-02T14:57:04+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+      "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T14:40:38+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+      "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T14:24:38+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+      "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T13:59:24+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-02T13:30:23+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T13:11:38+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T13:05:42+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-02T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+      "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T11:50:57+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T11:33:56+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T11:31:04+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-02T11:30:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+      "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T10:55:11+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T10:47:13+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T10:16:28+00:00",
+      "category": "Phishing"
+    },
+    {
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-02T09:26:17+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-02T08:54:02+00:00",
+      "category": "Phishing"
+    },
+    {
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-02T08:15:56+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-02T06:22:12+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
       "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
@@ -30,13 +233,6 @@
       "category": "Cyber news"
     },
     {
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-01T17:50:15+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
       "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
       "source": "The Hacker News",
@@ -51,60 +247,11 @@
       "category": "Cyber news"
     },
     {
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-01T16:10:33+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
       "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
       "source": "The Hacker News",
       "published_at": "2026-12-01T15:40:23+00:00",
       "category": "Cyber news"
-    },
-    {
-      "title": "Why the Service Desk Must Rethink Identity Verification",
-      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-01T15:01:11+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-01T14:18:36+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "easyDNS Data Breach Impacts Customer Information",
-      "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-01T13:37:38+00:00",
-      "category": "Data breaches"
-    },
-    {
-      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-01T13:27:50+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-      "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-01T13:17:08+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-01T13:08:08+00:00",
-      "category": "Vulnerabilities"
     },
     {
       "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
@@ -135,45 +282,10 @@
       "category": "Cyber news"
     },
     {
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-01T11:56:28+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
       "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
       "source": "The Hacker News",
       "published_at": "2026-12-01T11:33:30+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-      "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-01T11:22:16+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-      "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-01T11:11:46+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-      "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-01T10:59:57+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "CISA warns of hackers using AI tools to target federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-01T10:47:28+00:00",
       "category": "Cyber news"
     },
     {
@@ -191,31 +303,10 @@
       "category": "Malware"
     },
     {
-      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-      "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-01T09:01:01+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
       "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
       "source": "The Hacker News",
       "published_at": "2026-12-01T07:38:25+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-01T07:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-      "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-01T06:56:20+00:00",
       "category": "Cyber news"
     },
     {
@@ -237,90 +328,6 @@
       "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
       "source": "The Hacker News",
       "published_at": "2026-12-01T05:27:31+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-01T05:10:24+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-01T02:29:47+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-30T23:16:29+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-30T21:26:26+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-30T20:18:59+00:00",
-      "category": "Data breaches"
-    },
-    {
-      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-      "source": "SecurityWeek",
-      "published_at": "2026-11-30T18:55:41+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "published_at": "2026-11-30T18:38:45+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "source": "The Hacker News",
-      "published_at": "2026-11-30T17:53:41+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "source": "The Hacker News",
-      "published_at": "2026-11-30T16:38:52+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "source": "The Hacker News",
-      "published_at": "2026-11-30T16:02:56+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "source": "The Hacker News",
-      "published_at": "2026-11-30T15:16:38+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "source": "The Hacker News",
-      "published_at": "2026-11-30T12:23:02+00:00",
       "category": "Cyber news"
     },
     {
@@ -450,13 +457,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Autonomy Logic OpenPLC Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-19T12:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Elecbrakes EB2, VM1, ELBC2000",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
       "source": "CISA Advisories",
@@ -466,6 +466,13 @@
     {
       "title": "libumqtt",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
+      "source": "CISA Advisories",
+      "published_at": "2026-11-19T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Autonomy Logic OpenPLC Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
       "source": "CISA Advisories",
       "published_at": "2026-11-19T12:00:00+00:00",
       "category": "Cyber news"
@@ -485,24 +492,10 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Siemens RUGGEDCOM APE1808",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-17T12:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Multiple Vulnerabilities in Microsoft Products Could Allow for Remote Code Execution",
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-microsoft-products-could-allow-for-remote-code-execution_2026-134",
       "source": "CIS Advisories",
       "published_at": "2026-11-17T01:07:49+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Multiple Vulnerabilities in Fortinet Products Could Allow for Arbitrary Code Execution",
-      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-fortinet-products-could-allow-for-arbitrary-code-execution_2026-133",
-      "source": "CIS Advisories",
-      "published_at": "2026-11-11T05:39:09+00:00",
       "category": "Vulnerabilities"
     }
   ],
@@ -511,31 +504,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-02T02:25:06.210120+00:00"
+      "last_success_at": "2026-12-03T07:16:27.191637+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-02T02:25:06.210120+00:00"
+      "last_success_at": "2026-12-03T07:16:27.191637+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-02T02:25:06.210120+00:00"
+      "last_success_at": "2026-12-03T07:16:27.191637+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-02T02:25:06.210120+00:00"
+      "last_success_at": "2026-12-03T07:16:27.191637+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
-      "items": 11,
-      "last_success_at": "2026-12-02T02:25:06.210120+00:00"
+      "items": 10,
+      "last_success_at": "2026-12-03T07:16:27.191637+00:00"
     }
   ]
 }
