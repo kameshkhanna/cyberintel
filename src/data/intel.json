@@ -1,8 +1,16 @@
 {
   "source": "CISA KEV",
-  "updated_at": "2026-12-03T07:14:24.147960+00:00",
-  "total": 1810,
+  "updated_at": "2026-12-04T07:54:26.086995+00:00",
+  "total": 1811,
   "items": [
+    {
+      "cveID": "CVE-2026-87887",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "dateAdded": "2026-12-03",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-61500",
       "vendorProject": "Rejetto",
@@ -1194,14 +1202,6 @@
       "vulnerabilityName": "Progress LoadMaster Command Injection Vulnerability",
       "dateAdded": "2026-08-07",
       "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-63077",
-      "vendorProject": "JetBrains",
-      "product": "TeamCity",
-      "vulnerabilityName": "JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
-      "dateAdded": "2026-08-05",
-      "knownRansomwareCampaignUse": "Known"
     }
   ]
 }
