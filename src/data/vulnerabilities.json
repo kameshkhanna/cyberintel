@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T20:50:19.509943+00:00",
+  "updated_at": "2026-12-05T07:44:45.787557+00:00",
   "scope": "Latest CISA KEV entries, not the entire NVD catalog",
   "sources": {
-    "cisa_kev": "2026-12-04T20:48:19.563442+00:00",
+    "cisa_kev": "2026-12-05T07:42:44.436623+00:00",
     "nvd_success": 20,
     "nvd_requested": 20,
     "epss_available": true

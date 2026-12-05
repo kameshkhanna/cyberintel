@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-04T20:50:21.661750+00:00",
+  "updated_at": "2026-12-05T07:44:48.148972+00:00",
   "articles": [
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-05T05:55:22+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-05T05:51:09+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-04T21:56:42+00:00",
+      "category": "Malware"
+    },
     {
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
       "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
@@ -268,13 +289,6 @@
       "category": "Cyber news"
     },
     {
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-03T15:01:11+00:00",
-      "category": "Threat actors"
-    },
-    {
       "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
       "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
       "source": "The Hacker News",
@@ -301,20 +315,6 @@
       "source": "CISA Advisories",
       "published_at": "2026-12-03T12:00:00+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-03T09:33:45+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-03T08:56:46+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "Defense Critical Infrastructure Community Coordination Guide",
@@ -504,31 +504,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-04T20:50:21.661750+00:00"
+      "last_success_at": "2026-12-05T07:44:48.148972+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-04T20:50:21.661750+00:00"
+      "last_success_at": "2026-12-05T07:44:48.148972+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-04T20:50:21.661750+00:00"
+      "last_success_at": "2026-12-05T07:44:48.148972+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-04T20:50:21.661750+00:00"
+      "last_success_at": "2026-12-05T07:44:48.148972+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-04T20:50:21.661750+00:00"
+      "last_success_at": "2026-12-05T07:44:48.148972+00:00"
     }
   ]
 }
