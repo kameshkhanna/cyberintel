@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-06T07:30:30.235553+00:00",
+  "updated_at": "2026-12-06T20:30:45.207054+00:00",
   "articles": [
+    {
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-06T18:36:49+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-06T17:23:14+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-06T15:13:25+00:00",
+      "category": "Data breaches"
+    },
     {
       "title": "Mixpanel discloses new security breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -226,24 +247,10 @@
       "category": "Cyber news"
     },
     {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-04T08:38:40+00:00",
-      "category": "Data breaches"
-    },
-    {
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
       "source": "SecurityWeek",
       "published_at": "2026-12-04T08:02:45+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-04T07:37:14+00:00",
       "category": "Vulnerabilities"
     },
     {
@@ -266,13 +273,6 @@
       "source": "The Hacker News",
       "published_at": "2026-12-04T04:19:14+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-04T01:08:48+00:00",
-      "category": "Data breaches"
     },
     {
       "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
@@ -504,31 +504,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-06T07:30:30.235553+00:00"
+      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-06T07:30:30.235553+00:00"
+      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-06T07:30:30.235553+00:00"
+      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-06T07:30:30.235553+00:00"
+      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-06T07:30:30.235553+00:00"
+      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
     }
   ]
 }
