@@ -400,6 +400,14 @@
         "Apache HTTP": 2020,
         "Microsoft IIS": 1
       }
+    },
+    {
+      "date": "2026-12-07",
+      "totals": {
+        "Nginx": 56630844,
+        "Apache HTTP": 2005,
+        "Microsoft IIS": 1
+      }
     }
   ]
 }

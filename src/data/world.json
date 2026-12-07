@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-06T20:30:45.207054+00:00",
+  "updated_at": "2026-12-07T08:06:49.678728+00:00",
   "articles": [
+    {
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-07T07:48:45+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-07T06:16:21+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-07T05:42:14+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-06T21:27:55+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "A Vulnerability in Microsoft Azure API Management Could Allow for Privilege Escalation",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144",
+      "source": "CIS Advisories",
+      "published_at": "2026-12-06T21:18:44+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-06T21:01:30+00:00",
+      "category": "Data breaches"
+    },
     {
       "title": "Principal Financial Group hit by cyberattack, takes systems offline",
       "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
@@ -219,25 +261,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-04T10:50:25+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "UK Advances Targeted Ransomware Payment Ban",
       "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
       "source": "SecurityWeek",
       "published_at": "2026-12-04T10:42:06+00:00",
       "category": "Ransomware"
-    },
-    {
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-04T09:44:22+00:00",
-      "category": "Phishing"
     },
     {
       "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
@@ -287,27 +315,6 @@
       "source": "The Hacker News",
       "published_at": "2026-12-03T17:45:35+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-03T17:43:10+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-03T17:24:41+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-03T16:51:28+00:00",
-      "category": "Ransomware"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -504,31 +511,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
+      "last_success_at": "2026-12-07T08:06:49.678728+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
+      "last_success_at": "2026-12-07T08:06:49.678728+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
+      "last_success_at": "2026-12-07T08:06:49.678728+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
+      "last_success_at": "2026-12-07T08:06:49.678728+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
-      "items": 10,
-      "last_success_at": "2026-12-06T20:30:45.207054+00:00"
+      "items": 11,
+      "last_success_at": "2026-12-07T08:06:49.678728+00:00"
     }
   ]
 }
