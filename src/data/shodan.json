@@ -1,124 +1,124 @@
 {
   "source": "Shodan /shodan/host/count",
-  "generated_at": "2026-12-08T01:59:48.583815+00:00",
+  "generated_at": "2026-12-08T18:22:34.905390+00:00",
   "technologies": {
     "Nginx": {
       "query": "product:nginx",
-      "total": 56496402,
+      "total": 57034762,
       "facets": {
         "country": [
           {
             "label": "US",
-            "count": 14894267
+            "count": 15045418
           },
           {
             "label": "CN",
-            "count": 10274580
+            "count": 10375980
           },
           {
             "label": "HK",
-            "count": 4362070
+            "count": 4403527
           },
           {
             "label": "CA",
-            "count": 2914946
+            "count": 2944215
           },
           {
             "label": "DE",
-            "count": 2761191
+            "count": 2780431
           },
           {
             "label": "JP",
-            "count": 2354913
+            "count": 2378421
           },
           {
             "label": "SG",
-            "count": 1671453
+            "count": 1686401
           },
           {
             "label": "FR",
-            "count": 1514886
+            "count": 1524398
           }
         ],
         "port": [
           {
             "label": "80",
-            "count": 11707744
+            "count": 11754120
           },
           {
             "label": "443",
-            "count": 10353341
+            "count": 10407989
           },
           {
             "label": "888",
-            "count": 576203
+            "count": 580124
           },
           {
             "label": "8443",
-            "count": 448520
+            "count": 454541
           },
           {
             "label": "5001",
-            "count": 405380
+            "count": 409951
           },
           {
             "label": "5000",
-            "count": 384814
+            "count": 389321
           },
           {
             "label": "8888",
-            "count": 377521
+            "count": 381271
           },
           {
             "label": "8080",
-            "count": 275257
+            "count": 277995
           }
         ],
         "org": [
           {
             "label": "Meteverse Limited.",
-            "count": 11506046
+            "count": 11666875
           },
           {
             "label": "CDNetworks",
-            "count": 2268188
+            "count": 2302140
           },
           {
             "label": "METEVERSE LIMITED",
-            "count": 2221911
+            "count": 2207253
           },
           {
             "label": "Aliyun Computing Co., LTD",
-            "count": 1962562
+            "count": 1980202
           },
           {
             "label": "CDNetworks Inc.",
-            "count": 1626887
+            "count": 1651644
           },
           {
             "label": "DigitalOcean, LLC",
-            "count": 1399089
+            "count": 1402921
           },
           {
             "label": "China Mobile Communications Group Co., Ltd",
-            "count": 1318468
+            "count": 1332635
           },
           {
             "label": "Amazon Technologies Inc.",
-            "count": 1016064
+            "count": 1016287
           }
         ]
       },
-      "updated_at": "2026-12-08T01:59:48.583815+00:00"
+      "updated_at": "2026-12-08T18:22:34.905390+00:00"
     },
     "Apache HTTP": {
       "query": "product:Apache httpd",
-      "total": 2005,
+      "total": 2027,
       "facets": {
         "country": [
           {
             "label": "US",
-            "count": 881
+            "count": 893
           },
           {
             "label": "KR",
@@ -130,33 +130,33 @@
           },
           {
             "label": "JP",
-            "count": 129
-          },
-          {
-            "label": "CN",
-            "count": 50
+            "count": 130
           },
           {
             "label": "CA",
-            "count": 47
+            "count": 49
+          },
+          {
+            "label": "CN",
+            "count": 49
           },
           {
             "label": "GB",
-            "count": 41
+            "count": 42
           },
           {
             "label": "FR",
-            "count": 36
+            "count": 37
           }
         ],
         "port": [
           {
             "label": "443",
-            "count": 1075
+            "count": 1072
           },
           {
             "label": "80",
-            "count": 801
+            "count": 824
           },
           {
             "label": "81",
@@ -190,7 +190,7 @@
           },
           {
             "label": "Unified Layer",
-            "count": 119
+            "count": 120
           },
           {
             "label": "Amazon.com, Inc.",
@@ -198,15 +198,15 @@
           },
           {
             "label": "Korea Telecom",
-            "count": 76
+            "count": 75
           },
           {
             "label": "HostGator.com LLC",
-            "count": 59
+            "count": 63
           },
           {
             "label": "SK Broadband Co Ltd",
-            "count": 59
+            "count": 60
           },
           {
             "label": "A100 ROW GmbH",
@@ -218,7 +218,7 @@
           }
         ]
       },
-      "updated_at": "2026-12-08T01:59:48.583815+00:00"
+      "updated_at": "2026-12-08T18:22:34.905390+00:00"
     },
     "Microsoft IIS": {
       "query": "product:Microsoft IIS httpd",
@@ -243,7 +243,7 @@
           }
         ]
       },
-      "updated_at": "2026-12-08T01:59:48.583815+00:00"
+      "updated_at": "2026-12-08T18:22:34.905390+00:00"
     }
   }
 }

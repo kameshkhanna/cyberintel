@@ -1,6 +1,223 @@
 {
-  "updated_at": "2026-12-08T01:59:50.929135+00:00",
+  "updated_at": "2026-12-08T18:22:37.436780+00:00",
   "articles": [
+    {
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T16:41:24+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+      "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T16:29:40+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T15:02:56+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T15:01:11+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+      "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T13:29:32+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Siemens Mendix OIDC Provider",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "CISA Malcolm",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hitachi Energy RTU500 series CMU",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "CEFALY Connected",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Siemens Industrial Edge",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+      "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T11:53:13+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-08T11:39:46+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T11:35:20+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-08T11:20:18+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T10:50:20+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-08T10:49:13+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T10:40:24+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T10:30:19+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T09:57:06+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+      "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-08T08:57:35+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-08T08:48:17+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T08:38:40+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-08T07:44:42+00:00",
+      "category": "Phishing"
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08T07:36:09+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-08T06:10:57+00:00",
+      "category": "Vulnerabilities"
+    },
     {
       "title": "AARP takes systems offline over AI-related security concerns",
       "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
@@ -72,25 +289,11 @@
       "category": "Cyber news"
     },
     {
-      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-      "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-07T14:26:42+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
       "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
       "source": "The Hacker News",
       "published_at": "2026-12-07T13:44:30+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-      "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-07T13:25:47+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
@@ -100,25 +303,11 @@
       "category": "Cyber news"
     },
     {
-      "title": "US Power Giant NRG Reveals Customer Data Theft",
-      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-07T12:49:10+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
       "source": "BleepingComputer",
       "published_at": "2026-12-07T12:21:42+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-07T12:00:38+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -142,52 +331,10 @@
       "category": "Data breaches"
     },
     {
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-07T11:03:36+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-07T10:49:47+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-07T09:35:00+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T09:34:17+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-07T08:30:41+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
       "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
       "source": "The Hacker News",
       "published_at": "2026-12-07T08:28:10+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-07T07:48:45+00:00",
       "category": "Vulnerabilities"
     },
     {
@@ -205,46 +352,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06T21:27:55+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "A Vulnerability in Microsoft Azure API Management Could Allow for Privilege Escalation",
       "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144",
       "source": "CIS Advisories",
       "published_at": "2026-12-06T21:18:44+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06T21:01:30+00:00",
-      "category": "Data breaches"
-    },
-    {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06T18:36:49+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06T17:23:14+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-05T18:48:22+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -275,60 +387,11 @@
       "category": "Cyber news"
     },
     {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-05T11:04:59+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-05T05:55:22+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-05T05:51:09+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-04T16:16:11+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-04T15:13:53+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-04T12:02:04+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
       "published_at": "2026-12-04T12:00:00+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-04T11:36:14+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -366,13 +429,6 @@
       "category": "Cyber news"
     },
     {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-30T12:00:00+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
       "source": "CISA Advisories",
@@ -380,10 +436,10 @@
       "category": "Cyber news"
     },
     {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
-      "published_at": "2026-11-27T12:00:00+00:00",
+      "published_at": "2026-11-30T12:00:00+00:00",
       "category": "Vulnerabilities"
     },
     {
@@ -408,48 +464,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-25T12:00:00+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-24T12:00:00+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Danfoss AK-SM 8xxA Series",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-24T12:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "AutomationDirect C-More EA9 Programming Software",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-24T12:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-24T12:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-23T12:00:00+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "A Vulnerability in VMware Products Could Allow for Authentication Bypass",
       "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-vmware-products-could-allow-for-authentication-bypass_2026-140",
       "source": "CIS Advisories",
@@ -471,13 +485,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-20T12:00:00+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-138",
       "source": "CIS Advisories",
@@ -492,13 +499,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Autonomy Logic OpenPLC Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "source": "CISA Advisories",
-      "published_at": "2026-11-19T12:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Multiple Vulnerabilities in Oracle Products Could Allow for Remote Code Execution",
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-oracle-products-could-allow-for-remote-code-execution_2026-135",
       "source": "CIS Advisories",
@@ -511,31 +511,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-08T01:59:50.929135+00:00"
+      "last_success_at": "2026-12-08T18:22:37.436780+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-08T01:59:50.929135+00:00"
+      "last_success_at": "2026-12-08T18:22:37.436780+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-08T01:59:50.929135+00:00"
+      "last_success_at": "2026-12-08T18:22:37.436780+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-08T01:59:50.929135+00:00"
+      "last_success_at": "2026-12-08T18:22:37.436780+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
       "items": 11,
-      "last_success_at": "2026-12-08T01:59:50.929135+00:00"
+      "last_success_at": "2026-12-08T18:22:37.436780+00:00"
     }
   ]
 }
