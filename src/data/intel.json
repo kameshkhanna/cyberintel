@@ -1,8 +1,56 @@
 {
   "source": "CISA KEV",
-  "updated_at": "2026-12-09T11:17:40.890772+00:00",
-  "total": 1815,
+  "updated_at": "2026-12-10T02:58:41.026871+00:00",
+  "total": 1821,
   "items": [
+    {
+      "cveID": "CVE-2026-52910",
+      "vendorProject": "Linux",
+      "product": "Kernel",
+      "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-23871",
+      "vendorProject": "Meta Platforms",
+      "product": "WhatsApp",
+      "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-145717",
+      "vendorProject": "F5",
+      "product": "BIG-IP APM",
+      "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-144435",
+      "vendorProject": "F5",
+      "product": "AI Guardrails and Red Team",
+      "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-142748",
+      "vendorProject": "Microsoft",
+      "product": ".NET Framework",
+      "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-131530",
+      "vendorProject": "Cisco",
+      "product": "Secure Email Gateway",
+      "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-145693",
       "vendorProject": "Microsoft",
@@ -1153,54 +1201,6 @@
       "product": "Server",
       "vulnerabilityName": "TrueConf Server Missing Authentication for Critical Function Vulnerability",
       "dateAdded": "2026-08-20",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-64849",
-      "vendorProject": "MLflow",
-      "product": "MLflow",
-      "vulnerabilityName": "MLflow Server-Side Request Forgery Vulnerability",
-      "dateAdded": "2026-08-19",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-65400",
-      "vendorProject": "Apple",
-      "product": "macOS",
-      "vulnerabilityName": "Apple macOS Improper Authentication Vulnerability",
-      "dateAdded": "2026-08-18",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-59310",
-      "vendorProject": "Broadcom",
-      "product": "VMware vCenter",
-      "vulnerabilityName": "Broadcom VMware vCenter Path Traversal Vulnerability",
-      "dateAdded": "2026-08-18",
-      "knownRansomwareCampaignUse": "Known"
-    },
-    {
-      "cveID": "CVE-2026-55040",
-      "vendorProject": "Microsoft",
-      "product": "SharePoint",
-      "vulnerabilityName": "Microsoft SharePoint Weak Authentication Vulnerability",
-      "dateAdded": "2026-08-18",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-33824",
-      "vendorProject": "Microsoft",
-      "product": "Internet Key Exchange (IKE) Service Extensions",
-      "vulnerabilityName": "Microsoft Internet Key Exchange (IKE) Service Extensions Double Free Vulnerability",
-      "dateAdded": "2026-08-18",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2025-62593",
-      "vendorProject": "Ray-Project",
-      "product": "Ray",
-      "vulnerabilityName": "Ray-Project Ray Code Injection Vulnerability",
-      "dateAdded": "2026-08-17",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
