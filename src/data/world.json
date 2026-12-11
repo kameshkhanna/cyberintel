@@ -1,6 +1,181 @@
 {
-  "updated_at": "2026-12-10T22:40:10.016110+00:00",
+  "updated_at": "2026-12-11T15:03:57.930748+00:00",
   "articles": [
+    {
+      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T14:15:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T13:37:18+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T13:32:50+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T12:40:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T12:15:28+00:00",
+      "category": "Ransomware"
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T12:00:03+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Avant Data Breach Impacts Close to 11 Million People",
+      "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T11:54:55+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T10:58:58+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T10:42:05+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T09:34:17+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+      "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T09:33:14+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T09:19:37+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T08:56:38+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T08:23:15+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+      "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T08:15:39+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T08:13:21+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T07:19:57+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T07:06:30+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T07:04:46+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T06:35:13+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T05:03:54+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "A Vulnerability in Microsoft Internet Information Services (IIS) Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-internet-information-services-iis-could-allow-for-remote-code-execution_2026-155",
+      "source": "CIS Advisories",
+      "published_at": "2026-12-10T23:24:31+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Multiple Vulnerabilities in Citrix NetScaler ADC, Gateway, and SVM Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-citrix-netscaler-adc-gateway-and-svm-could-allow-for-remote-code-execution_2026-154",
+      "source": "CIS Advisories",
+      "published_at": "2026-12-10T23:22:00+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-10T23:15:51+00:00",
+      "category": "Ransomware"
+    },
     {
       "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
@@ -100,13 +275,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-      "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T14:28:05+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Nestlé confirms cyberattack impacting customer, partner data",
       "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
       "source": "BleepingComputer",
@@ -121,32 +289,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-      "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T13:25:16+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-      "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T12:29:25+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
       "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
       "source": "BleepingComputer",
       "published_at": "2026-12-10T12:15:11+00:00",
       "category": "Cyber news"
-    },
-    {
-      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
-      "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T12:14:25+00:00",
-      "category": "Malware"
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -212,24 +359,10 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-      "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T11:32:54+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
       "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
       "source": "The Hacker News",
       "published_at": "2026-12-10T11:19:29+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
-      "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T11:00:00+00:00",
       "category": "Cyber news"
     },
     {
@@ -240,13 +373,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-      "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T10:47:11+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
       "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
       "source": "The Hacker News",
@@ -254,45 +380,10 @@
       "category": "Threat actors"
     },
     {
-      "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
-      "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T10:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
       "published_at": "2026-12-10T09:44:22+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T08:40:20+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T08:01:11+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-      "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T07:40:54+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T07:35:31+00:00",
       "category": "Vulnerabilities"
     },
     {
@@ -303,87 +394,10 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T06:41:22+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T06:25:53+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T06:20:08+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-09T23:05:10+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-09T20:57:15+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-09T17:28:54+00:00",
-      "category": "Threat actors"
-    },
-    {
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-09T14:54:01+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-09T14:27:04+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-09T12:40:00+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
       "published_at": "2026-12-09T12:00:00+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-09T11:30:00+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-09T11:26:24+00:00",
       "category": "Vulnerabilities"
     },
     {
@@ -546,31 +560,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-10T22:40:10.016110+00:00"
+      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-10T22:40:10.016110+00:00"
+      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-10T22:40:10.016110+00:00"
+      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-10T22:40:10.016110+00:00"
+      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
-      "items": 16,
-      "last_success_at": "2026-12-10T22:40:10.016110+00:00"
+      "items": 18,
+      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
     }
   ]
 }
