@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-11T15:03:57.930748+00:00",
+  "updated_at": "2026-12-12T09:33:28.170603+00:00",
   "articles": [
+    {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T20:16:48+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T19:28:28+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "A Vulnerability in Palo Alto Networks PAN-OS Could Allow for Denial of Service",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-palo-alto-networks-pan-os-could-allow-for-denial-of-service_2026-156",
+      "source": "CIS Advisories",
+      "published_at": "2026-12-11T18:26:56+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T18:20:25+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T17:48:35+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T17:30:58+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T17:09:20+00:00",
+      "category": "Ransomware"
+    },
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-11T16:41:37+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-11T15:25:18+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11T15:01:11+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
       "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
@@ -49,6 +119,13 @@
       "source": "The Hacker News",
       "published_at": "2026-12-11T12:00:03+00:00",
       "category": "Cyber news"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "category": "Vulnerabilities"
     },
     {
       "title": "Avant Data Breach Impacts Close to 11 Million People",
@@ -198,13 +275,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T19:39:59+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
       "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
       "source": "The Hacker News",
@@ -233,20 +303,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T17:28:06+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T17:14:11+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
       "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
       "source": "The Hacker News",
@@ -268,32 +324,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-      "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-10T15:31:31+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T14:04:41+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
       "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
       "source": "The Hacker News",
       "published_at": "2026-12-10T14:00:57+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T12:15:11+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -352,8 +387,8 @@
       "category": "Cyber news"
     },
     {
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
       "source": "CISA Advisories",
       "published_at": "2026-12-10T12:00:00+00:00",
       "category": "Vulnerabilities"
@@ -366,32 +401,11 @@
       "category": "Cyber news"
     },
     {
-      "title": "Microsoft fixes printing issues triggered by security updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T10:52:26+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
       "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
       "source": "The Hacker News",
       "published_at": "2026-12-10T10:45:54+00:00",
       "category": "Threat actors"
-    },
-    {
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T09:44:22+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T07:27:01+00:00",
-      "category": "Vulnerabilities"
     },
     {
       "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
@@ -450,22 +464,8 @@
       "category": "Cyber news"
     },
     {
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "source": "CISA Advisories",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "CISA Malcolm",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-      "source": "CISA Advisories",
-      "published_at": "2026-12-08T12:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Siemens Industrial Edge",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
       "source": "CISA Advisories",
       "published_at": "2026-12-08T12:00:00+00:00",
       "category": "Cyber news"
@@ -485,15 +485,22 @@
       "category": "Cyber news"
     },
     {
-      "title": "Siemens Mendix Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "title": "Siemens Mendix OIDC Provider",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
       "source": "CISA Advisories",
       "published_at": "2026-12-08T12:00:00+00:00",
       "category": "Cyber news"
     },
     {
-      "title": "Siemens Mendix OIDC Provider",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "title": "CEFALY Connected",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "source": "CISA Advisories",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
       "source": "CISA Advisories",
       "published_at": "2026-12-08T12:00:00+00:00",
       "category": "Cyber news"
@@ -532,27 +539,6 @@
       "source": "CIS Advisories",
       "published_at": "2026-11-25T14:43:29+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "A Vulnerability in VMware Products Could Allow for Authentication Bypass",
-      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-vmware-products-could-allow-for-authentication-bypass_2026-140",
-      "source": "CIS Advisories",
-      "published_at": "2026-11-20T20:40:39+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Multiple Vulnerabilities in Mitel MiCollab Could Allow for Arbitrary Code Execution",
-      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mitel-micollab-could-allow-for-arbitrary-code-execution_2026-139",
-      "source": "CIS Advisories",
-      "published_at": "2026-11-20T20:39:44+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Multiple Vulnerabilities in PHP Could Allow for Remote Code Execution",
-      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-137",
-      "source": "CIS Advisories",
-      "published_at": "2026-11-20T18:02:56+00:00",
-      "category": "Vulnerabilities"
     }
   ],
   "sources": [
@@ -560,31 +546,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
+      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
+      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
+      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
+      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
-      "items": 18,
-      "last_success_at": "2026-12-11T15:03:57.930748+00:00"
+      "items": 16,
+      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
     }
   ]
 }

@@ -1,8 +1,16 @@
 {
   "source": "CISA KEV",
-  "updated_at": "2026-12-11T15:01:54.577852+00:00",
-  "total": 1825,
+  "updated_at": "2026-12-12T09:31:25.525421+00:00",
+  "total": 1826,
   "items": [
+    {
+      "cveID": "CVE-2026-140097",
+      "vendorProject": "Vite",
+      "product": "Vite",
+      "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "dateAdded": "2026-12-11",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-147577",
       "vendorProject": "Fortinet",
@@ -1193,14 +1201,6 @@
       "product": "Libuser",
       "vulnerabilityName": "Red Hat Libuser Race Condition Vulnerability",
       "dateAdded": "2026-08-26",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-60004",
-      "vendorProject": "Gitea",
-      "product": "Gitea",
-      "vulnerabilityName": "Gitea Code Injection Vulnerability",
-      "dateAdded": "2026-08-25",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
