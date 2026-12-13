@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-12T09:33:28.170603+00:00",
+  "updated_at": "2026-12-13T04:25:10.226793+00:00",
   "articles": [
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-12T17:50:56+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-12T15:16:54+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-12T14:10:19+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-12T11:48:35+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-12T10:53:27+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-12T10:10:06+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-12T10:06:50+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-12T09:44:28+00:00",
+      "category": "Malware"
+    },
     {
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -184,13 +240,6 @@
       "category": "Cyber news"
     },
     {
-      "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-      "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-11T08:15:39+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
       "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
       "source": "The Hacker News",
@@ -254,27 +303,6 @@
       "category": "Ransomware"
     },
     {
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T22:37:40+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T21:38:10+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10T20:18:19+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
       "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
       "source": "The Hacker News",
@@ -303,13 +331,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T16:23:21+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-153",
       "source": "CIS Advisories",
@@ -321,13 +342,6 @@
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-fortinet-products-could-allow-for-arbitrary-code-execution_2026-152",
       "source": "CIS Advisories",
       "published_at": "2026-12-10T15:35:36+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T14:00:57+00:00",
       "category": "Vulnerabilities"
     },
     {
@@ -392,20 +406,6 @@
       "source": "CISA Advisories",
       "published_at": "2026-12-10T12:00:00+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T11:19:29+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T10:45:54+00:00",
-      "category": "Threat actors"
     },
     {
       "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
@@ -546,31 +546,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
+      "last_success_at": "2026-12-13T04:25:10.226793+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
+      "last_success_at": "2026-12-13T04:25:10.226793+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
+      "last_success_at": "2026-12-13T04:25:10.226793+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
+      "last_success_at": "2026-12-13T04:25:10.226793+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
       "items": 16,
-      "last_success_at": "2026-12-12T09:33:28.170603+00:00"
+      "last_success_at": "2026-12-13T04:25:10.226793+00:00"
     }
   ]
 }
