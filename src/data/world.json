@@ -1,6 +1,139 @@
 {
-  "updated_at": "2026-12-13T21:32:34.434767+00:00",
+  "updated_at": "2026-12-14T14:02:07.838162+00:00",
   "articles": [
+    {
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-14T13:30:05+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-14T13:16:33+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-14T13:16:08+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T12:53:26+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-14T12:53:15+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "MedCom Solutions Data Breach Affects 500,000 People",
+      "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-14T12:19:01+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+      "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-14T12:06:52+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T11:46:23+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-14T11:40:03+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-14T11:03:06+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-14T10:59:08+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T10:40:07+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-14T10:03:00+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-14T09:28:23+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-14T09:26:25+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-14T09:02:47+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14T08:44:29+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-14T07:57:25+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-14T07:48:35+00:00",
+      "category": "Vulnerabilities"
+    },
     {
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
       "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -149,24 +282,10 @@
       "category": "Cyber news"
     },
     {
-      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-11T14:00:00+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
       "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
       "source": "The Hacker News",
       "published_at": "2026-12-11T13:37:18+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-11T13:32:50+00:00",
       "category": "Cyber news"
     },
     {
@@ -175,13 +294,6 @@
       "source": "The Hacker News",
       "published_at": "2026-12-11T12:40:00+00:00",
       "category": "Cyber news"
-    },
-    {
-      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-11T12:15:28+00:00",
-      "category": "Ransomware"
     },
     {
       "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
@@ -198,101 +310,10 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Avant Data Breach Impacts Close to 11 Million People",
-      "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-11T11:54:55+00:00",
-      "category": "Data breaches"
-    },
-    {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T10:58:58+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-11T10:42:05+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T09:34:17+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-      "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-11T09:33:14+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
       "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
       "source": "The Hacker News",
       "published_at": "2026-12-11T09:19:37+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-11T08:56:38+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T08:23:15+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-11T08:13:21+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-11T07:19:57+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-11T07:06:30+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11T07:04:46+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-11T06:35:13+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-11T05:03:54+00:00",
       "category": "Vulnerabilities"
     },
     {
@@ -308,27 +329,6 @@
       "source": "CIS Advisories",
       "published_at": "2026-12-10T23:22:00+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T18:44:25+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T18:18:28+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-10T18:07:02+00:00",
-      "category": "Malware"
     },
     {
       "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
@@ -546,31 +546,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-13T21:32:34.434767+00:00"
+      "last_success_at": "2026-12-14T14:02:07.838162+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-13T21:32:34.434767+00:00"
+      "last_success_at": "2026-12-14T14:02:07.838162+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-13T21:32:34.434767+00:00"
+      "last_success_at": "2026-12-14T14:02:07.838162+00:00"
     },
     {
       "source": "CISA Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-13T21:32:34.434767+00:00"
+      "last_success_at": "2026-12-14T14:02:07.838162+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
       "items": 16,
-      "last_success_at": "2026-12-13T21:32:34.434767+00:00"
+      "last_success_at": "2026-12-14T14:02:07.838162+00:00"
     }
   ]
 }
