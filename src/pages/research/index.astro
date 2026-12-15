@@ -22,7 +22,7 @@ const research = (await getCollection('research', ({ data }) => !data.draft))
           <p>Our first technical investigations are being prepared. Only completed research will appear here.</p>
         </section>
       ) : (
-        <div class="articles">
+        <div class="articles" aria-label="Published security research">
           {research.map((post) => (
             <article>
               <time datetime={post.data.pubDate.toISOString()}>
@@ -34,7 +34,14 @@ const research = (await getCollection('research', ({ data }) => !data.draft))
                 <a href={`/research/${post.id}/`}>{post.data.title}</a>
               </h2>
               <p>{post.data.description}</p>
-              <p class="tags">{post.data.tags.join(' · ')}</p>
+              {post.data.tags.length > 0 && (
+                <ul class="tags" aria-label="Research topics">
+                  {post.data.tags.map((tag) => <li>{tag}</li>)}
+                </ul>
+              )}
+              <a class="read-more" href={`/research/${post.id}/`}>
+                Read research →
+              </a>
             </article>
           ))}
         </div>
@@ -68,4 +75,55 @@ const research = (await getCollection('research', ({ data }) => !data.draft))
   .articles { margin-top: 36px; }
   article p { line-height: 1.6; }
   time, .tags { color: #516274; font-size: 0.9rem; }
+</style>
+
+<style>
+  .articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 24px;
+  }
+
+  .articles article {
+    display: flex;
+    flex-direction: column;
+    margin-top: 0;
+    transition: border-color 0.2s ease;
+  }
+
+  .articles article:hover {
+    border-color: #0c5544;
+  }
+
+  .articles h2 {
+    font-size: 1.4rem;
+    line-height: 1.35;
+  }
+
+  .articles .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+  }
+
+  .articles .tags li {
+    background: #eef5f1;
+    color: #0c5544;
+    border: 1px solid #c9dcd5;
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  .read-more {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 20px;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
 </style>
