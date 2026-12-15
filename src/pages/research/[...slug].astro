@@ -1,0 +1,106 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const articles = await getCollection(
+    'research',
+    ({ data }) => !data.draft
+  );
+
+  return articles.map((article) => ({
+    params: { slug: article.id },
+    props: { article },
+  }));
+}
+
+const { article } = Astro.props;
+const { Content } = await render(article);
+
+const formattedDate = article.data.pubDate.toLocaleDateString(
+  'en-GB',
+  { day: 'numeric', month: 'long', year: 'numeric' }
+);
+---
+
+<Layout title={`${article.data.title} | CyberIntel Research`} description={article.data.description}>
+    <div class="research-article">
+      <nav aria-label="Breadcrumb">
+        <a href="/">CyberIntel</a> /
+        <a href="/research/">Research</a>
+      </nav>
+
+      <header>
+        <p class="eyebrow">CYBERINTEL RESEARCH</p>
+        <h1>{article.data.title}</h1>
+        <p class="description">{article.data.description}</p>
+        <time datetime={article.data.pubDate.toISOString()}>
+          Published: {formattedDate}
+        </time>
+        <p class="tags">{article.data.tags.join(' · ')}</p>
+      </header>
+
+      <article class="content">
+        <Content />
+      </article>
+
+      <footer>
+        <a href="/research/">← Back to all research</a>
+      </footer>
+    </div>
+  </Layout>
+
+<style>
+
+  .research-article {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 56px 24px;
+  }
+
+  a { color: #0c5544; }
+
+  header { margin: 60px 0 36px; }
+
+  .eyebrow {
+    color: #94632d;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.15;
+  }
+
+  .description { font-size: 1.2rem; }
+
+  time, .tags {
+    color: #516274;
+    font-size: 0.9rem;
+  }
+
+  .content {
+    background: white;
+    padding: 32px;
+    border: 1px solid #dde5ed;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .content :global(pre) {
+    overflow-x: auto;
+    padding: 20px;
+    border-radius: 8px;
+    background: #15243b;
+    color: #f9f8f5;
+  }
+
+  .content :global(img) {
+    max-width: 100%;
+    height: auto;
+  }
+
+  footer { margin-top: 36px; }
+</style>

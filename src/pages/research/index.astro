@@ -1,0 +1,71 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+
+const research = (await getCollection('research', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<Layout title="Security Research | CyberIntel" description="Independent cybersecurity research, threat hunting and API security investigations.">
+    <div class="research-shell">
+      <a href="/">← CyberIntel homepage</a>
+      <p class="eyebrow">CYBERINTEL RESEARCH</p>
+      <h1>Security Research & Insights</h1>
+      <p class="intro">
+        Independent technical investigations, practical security research
+        and evidence-based analysis.
+      </p>
+
+      {research.length === 0 ? (
+        <section class="empty">
+          <h2>Research publications coming soon</h2>
+          <p>Our first technical investigations are being prepared. Only completed research will appear here.</p>
+        </section>
+      ) : (
+        <div class="articles">
+          {research.map((post) => (
+            <article>
+              <time datetime={post.data.pubDate.toISOString()}>
+                {post.data.pubDate.toLocaleDateString('en-GB', {
+                  day: 'numeric', month: 'long', year: 'numeric'
+                })}
+              </time>
+              <h2>
+                <a href={`/research/${post.id}/`}>{post.data.title}</a>
+              </h2>
+              <p>{post.data.description}</p>
+              <p class="tags">{post.data.tags.join(' · ')}</p>
+            </article>
+          ))}
+        </div>
+      )}
+    </div>
+  </Layout>
+
+<style>
+  .research-shell {
+    max-width: 1050px;
+    margin: auto;
+    padding: 64px 24px;
+  }
+  a { color: #0c5544; }
+  .eyebrow {
+    margin-top: 64px;
+    color: #94632d;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+  }
+  h1 { font-size: clamp(2.2rem, 5vw, 4rem); }
+  .intro { font-size: 1.2rem; line-height: 1.7; }
+  .empty, article {
+    background: white;
+    border: 1px solid #dde5ed;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 24px;
+  }
+  .articles { margin-top: 36px; }
+  article p { line-height: 1.6; }
+  time, .tags { color: #516274; font-size: 0.9rem; }
+</style>
