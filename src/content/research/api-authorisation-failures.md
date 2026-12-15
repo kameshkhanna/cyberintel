@@ -1,14 +1,14 @@
 ---
 title: "Investigating API Authorisation Failures: An OWASP crAPI Case Study"
 description: "A two-account investigation of object-level authorisation and vehicle service-history access controls in OWASP crAPI."
-pubDate: 2026-12-14
+pubDate: 2026-12-15
 updatedDate: 2026-12-15
 tags:
   - API Security
   - OWASP
   - BOLA
   - Penetration Testing
-draft: true
+draft: false
 ---
 
 # Investigating API Authorisation Failures
@@ -275,4 +275,4 @@ This research is based on an authorised local OWASP crAPI laboratory investigati
 
 Authentication tokens, passwords, vehicle PINs, complete VINs and owner contact information have been excluded.
 
-**Status: Draft pending technical and editorial review.**
+**Status: Published research case study.**
