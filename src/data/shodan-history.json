@@ -472,6 +472,14 @@
         "Apache HTTP": 1881,
         "Microsoft IIS": 1
       }
+    },
+    {
+      "date": "2026-12-16",
+      "totals": {
+        "Nginx": 57325080,
+        "Apache HTTP": 1837,
+        "Microsoft IIS": 1
+      }
     }
   ]
 }

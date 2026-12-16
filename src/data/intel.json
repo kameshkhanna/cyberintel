@@ -1,8 +1,24 @@
 {
   "source": "CISA KEV",
-  "updated_at": "2026-12-15T13:54:18.665844+00:00",
-  "total": 1826,
+  "updated_at": "2026-12-16T08:31:17.911682+00:00",
+  "total": 1828,
   "items": [
+    {
+      "cveID": "CVE-2026-142119",
+      "vendorProject": "ONLYOFFICE",
+      "product": "Workspace",
+      "vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "dateAdded": "2026-12-15",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-123903",
+      "vendorProject": "Broadcom",
+      "product": "VMware vCenter Server",
+      "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-15",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-140097",
       "vendorProject": "Vite",
@@ -1184,22 +1200,6 @@
       "vendorProject": "Microsoft",
       "product": "SQL Server",
       "vulnerabilityName": "Microsoft SQL Server Remote Code Execution Vulnerability",
-      "dateAdded": "2026-08-26",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2015-5287",
-      "vendorProject": "Red Hat",
-      "product": "Automatic Bug Reporting Tool",
-      "vulnerabilityName": "Red Hat Automatic Bug Reporting Tool Privilege Escalation Vulnerability",
-      "dateAdded": "2026-08-26",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2015-3246",
-      "vendorProject": "Red Hat",
-      "product": "Libuser",
-      "vulnerabilityName": "Red Hat Libuser Race Condition Vulnerability",
       "dateAdded": "2026-08-26",
       "knownRansomwareCampaignUse": "Unknown"
     }

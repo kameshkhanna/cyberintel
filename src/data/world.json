@@ -1,6 +1,125 @@
 {
-  "updated_at": "2026-12-15T13:56:23.078333+00:00",
+  "updated_at": "2026-12-16T08:33:21.106597+00:00",
   "articles": [
+    {
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-16T08:29:14+00:00",
+      "category": "Ransomware"
+    },
+    {
+      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-16T08:18:44+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-16T07:19:18+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-16T07:14:09+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Multiple Vulnerabilities in Oracle Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-oracle-products-could-allow-for-arbitrary-code-execution_2026-158",
+      "source": "CIS Advisories",
+      "published_at": "2026-12-16T06:59:42+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-16T06:26:32+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-16T05:46:48+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T20:53:52+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T20:00:03+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-15T17:26:33+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Aurascape Raises $55 Million in Series B Funding",
+      "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-15T16:32:56+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-15T16:22:43+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T16:18:25+00:00",
+      "category": "Phishing"
+    },
+    {
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-15T16:10:25+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T16:00:30+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15T15:01:11+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-15T14:27:17+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
       "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
@@ -28,6 +147,13 @@
       "source": "The Hacker News",
       "published_at": "2026-12-15T12:40:00+00:00",
       "category": "Cyber news"
+    },
+    {
+      "title": "Multiple Vulnerabilities in Apple Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-apple-products-could-allow-for-arbitrary-code-execution_2026-157",
+      "source": "CIS Advisories",
+      "published_at": "2026-12-15T12:35:38+00:00",
+      "category": "Vulnerabilities"
     },
     {
       "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
@@ -114,13 +240,6 @@
       "category": "Cyber news"
     },
     {
-      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-      "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-15T07:56:38+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Barnes & Noble discloses data breach exposing customer info",
       "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
       "source": "BleepingComputer",
@@ -163,46 +282,11 @@
       "category": "Ransomware"
     },
     {
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T16:36:17+00:00",
-      "category": "Ransomware"
-    },
-    {
       "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
       "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
       "source": "The Hacker News",
       "published_at": "2026-12-14T15:37:39+00:00",
       "category": "Malware"
-    },
-    {
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T15:01:11+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-14T14:27:10+00:00",
-      "category": "Ransomware"
-    },
-    {
-      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-      "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-14T14:20:20+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T14:04:56+00:00",
-      "category": "Phishing"
     },
     {
       "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
@@ -212,18 +296,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
       "source": "The Hacker News",
       "published_at": "2026-12-14T13:16:08+00:00",
       "category": "Malware"
-    },
-    {
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T12:53:26+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
@@ -231,13 +308,6 @@
       "source": "CISA Advisories",
       "published_at": "2026-12-14T12:00:00+00:00",
       "category": "Cyber news"
-    },
-    {
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T11:46:23+00:00",
-      "category": "Vulnerabilities"
     },
     {
       "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
@@ -252,62 +322,6 @@
       "source": "The Hacker News",
       "published_at": "2026-12-14T10:59:08+00:00",
       "category": "Malware"
-    },
-    {
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T10:40:07+00:00",
-      "category": "Data breaches"
-    },
-    {
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-14T10:03:00+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-14T09:28:23+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-14T08:44:29+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-14T07:57:25+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-14T07:48:35+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-13T06:14:43+00:00",
-      "category": "Phishing"
-    },
-    {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-12T11:48:35+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "A Vulnerability in Palo Alto Networks PAN-OS Could Allow for Denial of Service",
@@ -546,31 +560,31 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-15T13:56:23.078333+00:00"
+      "last_success_at": "2026-12-16T08:33:21.106597+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-15T13:56:23.078333+00:00"
+      "last_success_at": "2026-12-16T08:33:21.106597+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-15T13:56:23.078333+00:00"
+      "last_success_at": "2026-12-16T08:33:21.106597+00:00"
     },
     {
       "source": "CISA Advisories",
-      "status": "ok",
-      "items": 18,
+      "status": "failed",
+      "items": 0,
       "last_success_at": "2026-12-15T13:56:23.078333+00:00"
     },
     {
       "source": "CIS Advisories",
       "status": "ok",
-      "items": 16,
-      "last_success_at": "2026-12-15T13:56:23.078333+00:00"
+      "items": 18,
+      "last_success_at": "2026-12-16T08:33:21.106597+00:00"
     }
   ]
 }
