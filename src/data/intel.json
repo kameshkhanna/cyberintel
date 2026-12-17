@@ -1,8 +1,32 @@
 {
   "source": "CISA KEV",
-  "updated_at": "2026-12-17T12:59:35.915103+00:00",
-  "total": 1850,
+  "updated_at": "2026-12-17T22:02:34.927038+00:00",
+  "total": 1853,
   "items": [
+    {
+      "cveID": "CVE-2026-154269",
+      "vendorProject": "Drupal",
+      "product": "Core",
+      "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+      "dateAdded": "2026-12-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-151754",
+      "vendorProject": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-133146",
+      "vendorProject": "Ping Identity",
+      "product": "PingAM",
+      "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "dateAdded": "2026-12-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-86934",
       "vendorProject": "Claris",
@@ -1177,30 +1201,6 @@
       "product": "RouterOS",
       "vulnerabilityName": "MikroTik RouterOS Missing Authentication for Critical Function Vulnerability",
       "dateAdded": "2026-09-10",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-87491",
-      "vendorProject": "Google",
-      "product": "Chromium V8",
-      "vulnerabilityName": "Google Chromium V8 Out of Bounds Write Vulnerability",
-      "dateAdded": "2026-09-09",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-20079",
-      "vendorProject": "Cisco",
-      "product": "Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management",
-      "vulnerabilityName": "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "dateAdded": "2026-09-09",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-19490",
-      "vendorProject": "Citrix",
-      "product": "NetScaler",
-      "vulnerabilityName": "Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "dateAdded": "2026-09-09",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]

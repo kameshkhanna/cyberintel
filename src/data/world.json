@@ -1,6 +1,132 @@
 {
-  "updated_at": "2026-12-17T13:01:41.806560+00:00",
+  "updated_at": "2026-12-17T22:04:38.595491+00:00",
   "articles": [
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T20:19:23+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T19:48:21+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T19:24:00+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T18:55:47+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-17T18:35:51+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T17:32:37+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T16:38:25+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T15:29:51+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T15:01:11+00:00",
+      "category": "Ransomware"
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T14:55:00+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T14:49:19+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-17T14:41:17+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T14:27:54+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T14:24:20+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T13:51:19+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T13:24:48+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T12:57:41+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T12:40:00+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
       "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
@@ -21,6 +147,13 @@
       "source": "SecurityWeek",
       "published_at": "2026-12-17T11:53:15+00:00",
       "category": "Vulnerabilities"
+    },
+    {
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T11:30:39+00:00",
+      "category": "Cyber news"
     },
     {
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
@@ -135,24 +268,10 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T20:42:34+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
       "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "source": "The Hacker News",
       "published_at": "2026-12-16T19:26:51+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T19:04:36+00:00",
       "category": "Vulnerabilities"
     },
     {
@@ -163,53 +282,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T18:15:05+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
       "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
       "source": "The Hacker News",
       "published_at": "2026-12-16T17:00:55+00:00",
       "category": "Malware"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T16:56:17+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T16:46:07+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T15:28:51+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T15:16:11+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T15:00:10+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
@@ -226,67 +303,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T13:01:09+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
       "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
       "source": "SecurityWeek",
       "published_at": "2026-12-16T13:00:23+00:00",
       "category": "Cyber news"
-    },
-    {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T12:54:08+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-16T12:30:20+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Rebuild the planet",
-      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T11:46:04+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-16T11:31:30+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T11:24:34+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T10:54:04+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T10:24:02+00:00",
-      "category": "Vulnerabilities"
     },
     {
       "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
@@ -296,31 +317,10 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T07:14:09+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Multiple Vulnerabilities in Oracle Products Could Allow for Arbitrary Code Execution",
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-oracle-products-could-allow-for-arbitrary-code-execution_2026-158",
       "source": "CIS Advisories",
       "published_at": "2026-12-16T06:59:42+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T06:26:32+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T05:46:48+00:00",
       "category": "Vulnerabilities"
     },
     {
@@ -546,13 +546,6 @@
       "source": "CIS Advisories",
       "published_at": "2026-12-06T21:18:44+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Multiple Vulnerabilities in Juniper Products Could Allow for Arbitrary Code Execution",
-      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-juniper-products-could-allow-for-arbitrary-code-execution_2026-143",
-      "source": "CIS Advisories",
-      "published_at": "2026-11-26T16:40:54+00:00",
-      "category": "Vulnerabilities"
     }
   ],
   "sources": [
@@ -560,19 +553,19 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-17T13:01:41.806560+00:00"
+      "last_success_at": "2026-12-17T22:04:38.595491+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-17T13:01:41.806560+00:00"
+      "last_success_at": "2026-12-17T22:04:38.595491+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-17T13:01:41.806560+00:00"
+      "last_success_at": "2026-12-17T22:04:38.595491+00:00"
     },
     {
       "source": "CISA Advisories",
@@ -583,8 +576,8 @@
     {
       "source": "CIS Advisories",
       "status": "ok",
-      "items": 18,
-      "last_success_at": "2026-12-17T13:01:41.806560+00:00"
+      "items": 17,
+      "last_success_at": "2026-12-17T22:04:38.595491+00:00"
     }
   ]
 }

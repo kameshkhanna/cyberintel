@@ -484,8 +484,8 @@
     {
       "date": "2026-12-17",
       "totals": {
-        "Nginx": 57500964,
-        "Apache HTTP": 1807,
+        "Nginx": 57881214,
+        "Apache HTTP": 1795,
         "Microsoft IIS": 1
       }
     }
