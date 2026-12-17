@@ -1,12 +1,47 @@
 {
-  "updated_at": "2026-12-16T21:04:28.955472+00:00",
+  "updated_at": "2026-12-17T05:51:18.874008+00:00",
   "articles": [
+    {
+      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-17T05:31:30+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T01:34:34+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-16T22:32:21+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-16T21:37:40+00:00",
+      "category": "Data breaches"
+    },
     {
       "title": "Resy dining reservation service taken offline after security incident",
       "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
       "source": "BleepingComputer",
       "published_at": "2026-12-16T20:46:03+00:00",
       "category": "Cyber news"
+    },
+    {
+      "title": "Multiple Vulnerabilities in Cisco Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-cisco-products-could-allow-for-arbitrary-code-execution_2026-160",
+      "source": "CIS Advisories",
+      "published_at": "2026-12-16T20:44:09+00:00",
+      "category": "Vulnerabilities"
     },
     {
       "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
@@ -247,39 +282,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-15T20:53:52+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-15T20:00:03+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-15T17:26:33+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
       "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
       "source": "The Hacker News",
       "published_at": "2026-12-15T16:22:43+00:00",
       "category": "Cyber news"
-    },
-    {
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-15T16:18:25+00:00",
-      "category": "Phishing"
     },
     {
       "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
@@ -553,19 +560,19 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-16T21:04:28.955472+00:00"
+      "last_success_at": "2026-12-17T05:51:18.874008+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-16T21:04:28.955472+00:00"
+      "last_success_at": "2026-12-17T05:51:18.874008+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-16T21:04:28.955472+00:00"
+      "last_success_at": "2026-12-17T05:51:18.874008+00:00"
     },
     {
       "source": "CISA Advisories",
@@ -576,8 +583,8 @@
     {
       "source": "CIS Advisories",
       "status": "ok",
-      "items": 17,
-      "last_success_at": "2026-12-16T21:04:28.955472+00:00"
+      "items": 18,
+      "last_success_at": "2026-12-17T05:51:18.874008+00:00"
     }
   ]
 }
