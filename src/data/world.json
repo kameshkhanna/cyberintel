@@ -1,12 +1,103 @@
 {
-  "updated_at": "2026-12-17T05:51:18.874008+00:00",
+  "updated_at": "2026-12-17T13:01:41.806560+00:00",
   "articles": [
+    {
+      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-17T12:34:51+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T12:21:42+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-17T11:53:15+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T11:19:46+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-17T10:54:33+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-17T10:37:49+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T08:47:35+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T08:36:28+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T08:30:11+00:00",
+      "category": "Phishing"
+    },
+    {
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T08:01:26+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T07:14:15+00:00",
+      "category": "Vulnerabilities"
+    },
     {
       "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
       "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
       "source": "SecurityWeek",
       "published_at": "2026-12-17T05:31:30+00:00",
       "category": "Cyber news"
+    },
+    {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-17T05:16:22+00:00",
+      "category": "Vulnerabilities"
     },
     {
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -184,20 +275,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-16T11:18:31+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-      "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-16T11:08:31+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Microsoft fixes Windows Hello issues caused by December updates",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
       "source": "BleepingComputer",
@@ -217,41 +294,6 @@
       "source": "CIS Advisories",
       "published_at": "2026-12-16T10:17:33+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T09:34:00+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-16T09:30:43+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T08:29:14+00:00",
-      "category": "Ransomware"
-    },
-    {
-      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-16T08:18:44+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T07:19:18+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
@@ -282,53 +324,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-15T16:22:43+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-15T16:10:25+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-15T14:27:17+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-15T12:40:00+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Multiple Vulnerabilities in Apple Products Could Allow for Arbitrary Code Execution",
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-apple-products-could-allow-for-arbitrary-code-execution_2026-157",
       "source": "CIS Advisories",
       "published_at": "2026-12-15T12:35:38+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-15T12:35:00+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-15T11:00:00+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
@@ -560,19 +560,19 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-17T05:51:18.874008+00:00"
+      "last_success_at": "2026-12-17T13:01:41.806560+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-17T05:51:18.874008+00:00"
+      "last_success_at": "2026-12-17T13:01:41.806560+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-17T05:51:18.874008+00:00"
+      "last_success_at": "2026-12-17T13:01:41.806560+00:00"
     },
     {
       "source": "CISA Advisories",
@@ -584,7 +584,7 @@
       "source": "CIS Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-17T05:51:18.874008+00:00"
+      "last_success_at": "2026-12-17T13:01:41.806560+00:00"
     }
   ]
 }
