@@ -1,6 +1,139 @@
 {
-  "updated_at": "2026-12-18T05:22:08.163588+00:00",
+  "updated_at": "2026-12-18T12:44:11.406454+00:00",
   "articles": [
+    {
+      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-18T12:20:42+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T12:02:23+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-18T11:41:57+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T11:37:38+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T11:25:19+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T11:24:48+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T11:13:35+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-18T11:04:15+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T10:20:40+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T09:16:32+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-18T09:12:30+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-18T09:06:31+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T08:56:08+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T08:13:51+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T06:04:58+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T06:00:54+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T05:21:43+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T05:21:26+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T05:18:19+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "Multiple Vulnerabilities in PHP Could Allow for Remote Code Execution",
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-161",
@@ -156,13 +289,6 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T11:30:39+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
       "source": "BleepingComputer",
@@ -177,13 +303,6 @@
       "category": "Data breaches"
     },
     {
-      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-17T10:37:49+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
       "source": "BleepingComputer",
@@ -191,130 +310,11 @@
       "category": "Vulnerabilities"
     },
     {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T08:47:35+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T08:36:28+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T08:30:11+00:00",
-      "category": "Phishing"
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T08:01:26+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T07:14:15+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-      "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-17T05:31:30+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T05:16:22+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T01:34:34+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T22:32:21+00:00",
-      "category": "Data breaches"
-    },
-    {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T21:37:40+00:00",
-      "category": "Data breaches"
-    },
-    {
-      "title": "Resy dining reservation service taken offline after security incident",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-16T20:46:03+00:00",
-      "category": "Cyber news"
-    },
-    {
       "title": "Multiple Vulnerabilities in Cisco Products Could Allow for Arbitrary Code Execution",
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-cisco-products-could-allow-for-arbitrary-code-execution_2026-160",
       "source": "CIS Advisories",
       "published_at": "2026-12-16T20:44:09+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T19:26:51+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T18:49:03+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-16T17:00:55+00:00",
-      "category": "Malware"
-    },
-    {
-      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-16T14:22:28+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-16T13:05:45+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-      "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-16T13:00:23+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
@@ -560,19 +560,19 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-18T05:22:08.163588+00:00"
+      "last_success_at": "2026-12-18T12:44:11.406454+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-18T05:22:08.163588+00:00"
+      "last_success_at": "2026-12-18T12:44:11.406454+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-18T05:22:08.163588+00:00"
+      "last_success_at": "2026-12-18T12:44:11.406454+00:00"
     },
     {
       "source": "CISA Advisories",
@@ -584,7 +584,7 @@
       "source": "CIS Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-18T05:22:08.163588+00:00"
+      "last_success_at": "2026-12-18T12:44:11.406454+00:00"
     }
   ]
 }
