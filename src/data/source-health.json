@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:44:26.456327+00:00",
+  "generated_at": "2026-12-18T20:19:04.275858+00:00",
   "meaning": "Last validated build-time snapshot; not a live uptime monitor",
   "overall": "current",
   "sources": [
@@ -8,7 +8,7 @@
       "label": "CISA KEV",
       "status": "current",
       "items": 150,
-      "updated_at": "2026-12-18T12:41:40.332097+00:00",
+      "updated_at": "2026-12-18T20:16:44.248805+00:00",
       "age_hours": 0.0,
       "collector": "success"
     },
@@ -17,7 +17,7 @@
       "label": "Global Cyber Watch",
       "status": "current",
       "items": 79,
-      "updated_at": "2026-12-18T12:44:11.406454+00:00",
+      "updated_at": "2026-12-18T20:18:50.430352+00:00",
       "age_hours": 0.0,
       "collector": "success"
     },
@@ -26,7 +26,7 @@
       "label": "Shodan snapshots",
       "status": "current",
       "items": 3,
-      "updated_at": "2026-12-18T12:44:09.001094+00:00",
+      "updated_at": "2026-12-18T20:18:48.175202+00:00",
       "age_hours": 0.0,
       "collector": "success"
     },
@@ -35,7 +35,7 @@
       "label": "NVD / EPSS enrichment",
       "status": "current",
       "items": 20,
-      "updated_at": "2026-12-18T12:44:08.936254+00:00",
+      "updated_at": "2026-12-18T20:18:48.096057+00:00",
       "age_hours": 0.0,
       "collector": "success"
     }

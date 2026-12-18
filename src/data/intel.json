@@ -1,8 +1,88 @@
 {
   "source": "CISA KEV",
-  "updated_at": "2026-12-18T12:41:40.332097+00:00",
-  "total": 1853,
+  "updated_at": "2026-12-18T20:16:44.248805+00:00",
+  "total": 1861,
   "items": [
+    {
+      "cveID": "CVE-2026-155117",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-155112",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-155111",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-152079",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-152070",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146888",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146879",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146868",
+      "vendorProject": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146859",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146857",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-154269",
       "vendorProject": "Drupal",
@@ -313,22 +393,6 @@
       "product": "Exchange Server",
       "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "dateAdded": "2026-12-07",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-80326",
-      "vendorProject": "Ping Identity",
-      "product": "PingIDM",
-      "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "dateAdded": "2026-12-04",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-80325",
-      "vendorProject": "Ping Identity",
-      "product": "PingIDM",
-      "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "dateAdded": "2026-12-04",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
@@ -1137,70 +1201,6 @@
       "product": "Identity Services Engine",
       "vulnerabilityName": "Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability",
       "dateAdded": "2026-09-16",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-58704",
-      "vendorProject": "Google",
-      "product": "Pixel",
-      "vulnerabilityName": "Google Pixel Improper Authorization Vulnerability",
-      "dateAdded": "2026-09-16",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-76461",
-      "vendorProject": "Cisco",
-      "product": "Secure Email Gateway",
-      "vulnerabilityName": "Cisco Secure Email Gateway SQL Injection Vulnerability",
-      "dateAdded": "2026-09-14",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-85706",
-      "vendorProject": "GitLab",
-      "product": "Community Edition and Enterprise Edition",
-      "vulnerabilityName": "GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability",
-      "dateAdded": "2026-09-11",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-84869",
-      "vendorProject": "ConnectWise",
-      "product": "ScreenConnect",
-      "vulnerabilityName": "ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability",
-      "dateAdded": "2026-09-11",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-42018",
-      "vendorProject": "JFrog",
-      "product": "Artifactory",
-      "vulnerabilityName": "JFrog Artifactory Improper Authentication Vulnerability",
-      "dateAdded": "2026-09-11",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-42016",
-      "vendorProject": "JFrog",
-      "product": "Artifactory",
-      "vulnerabilityName": "JFrog Artifactory Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-09-11",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-86060",
-      "vendorProject": "MikroTik",
-      "product": "RouterOS",
-      "vulnerabilityName": "MikroTik RouterOS Improper Neutralization of Argument Delimiters in a Command Vulnerability",
-      "dateAdded": "2026-09-10",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-67277",
-      "vendorProject": "MikroTik",
-      "product": "RouterOS",
-      "vulnerabilityName": "MikroTik RouterOS Missing Authentication for Critical Function Vulnerability",
-      "dateAdded": "2026-09-10",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]

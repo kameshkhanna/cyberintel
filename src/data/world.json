@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-18T12:44:11.406454+00:00",
+  "updated_at": "2026-12-18T20:18:50.430352+00:00",
   "articles": [
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T20:12:09+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T19:54:51+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T17:45:31+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-18T17:44:35+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T15:00:10+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-18T14:36:17+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-18T14:31:09+00:00",
+      "category": "Data breaches"
+    },
+    {
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-18T12:53:57+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
       "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
@@ -254,62 +310,6 @@
       "category": "Cyber news"
     },
     {
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T12:57:41+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T12:40:00+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-17T12:34:51+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T12:21:42+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-17T11:53:15+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T11:19:46+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-      "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-17T10:54:33+00:00",
-      "category": "Data breaches"
-    },
-    {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T10:00:00+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "Multiple Vulnerabilities in Cisco Products Could Allow for Arbitrary Code Execution",
       "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-cisco-products-could-allow-for-arbitrary-code-execution_2026-160",
       "source": "CIS Advisories",
@@ -560,19 +560,19 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-18T12:44:11.406454+00:00"
+      "last_success_at": "2026-12-18T20:18:50.430352+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-18T12:44:11.406454+00:00"
+      "last_success_at": "2026-12-18T20:18:50.430352+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-18T12:44:11.406454+00:00"
+      "last_success_at": "2026-12-18T20:18:50.430352+00:00"
     },
     {
       "source": "CISA Advisories",
@@ -584,7 +584,7 @@
       "source": "CIS Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-18T12:44:11.406454+00:00"
+      "last_success_at": "2026-12-18T20:18:50.430352+00:00"
     }
   ]
 }
