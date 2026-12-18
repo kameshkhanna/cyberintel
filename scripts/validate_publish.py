@@ -146,6 +146,42 @@ def validate(source, obj, file, collection, max_items):
         snapshots = history.get('snapshots', [])
         if not isinstance(snapshots, list) or len(snapshots) > 100:
             fail('shodan-history.json: invalid history size')
+
+        seen_dates = set()
+
+        for entry in snapshots:
+            if not isinstance(entry, dict):
+                fail('shodan-history.json: invalid snapshot record')
+
+            date_value = entry.get('date')
+            if not isinstance(date_value, str):
+                fail('shodan-history.json: invalid snapshot date')
+
+            try:
+                parsed_date = dt.date.fromisoformat(date_value)
+            except ValueError:
+                fail('shodan-history.json: malformed snapshot date')
+
+            if parsed_date.isoformat() != date_value:
+                fail('shodan-history.json: invalid date format')
+
+            if parsed_date > NOW.date() + dt.timedelta(days=1):
+                fail('shodan-history.json: future snapshot date')
+
+            if date_value in seen_dates:
+                fail('shodan-history.json: duplicate snapshot date')
+
+            seen_dates.add(date_value)
+
+            totals = entry.get('totals')
+            if not isinstance(totals, dict) or len(totals) > 12:
+                fail('shodan-history.json: invalid totals')
+
+            for technology, count in totals.items():
+                scalar_text(technology, 'Shodan history technology', 100)
+
+                if not isinstance(count, int) or isinstance(count, bool) or count < 0:
+                    fail('shodan-history.json: invalid technology count')
     return len(obj.get(collection, [])) if collection else len(obj.get('technologies', {}))
 
 
