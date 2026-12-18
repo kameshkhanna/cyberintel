@@ -86,6 +86,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      actions: write
     steps:
       - uses: actions/checkout@v5
         with:
@@ -172,6 +173,10 @@ jobs:
               --title "Update validated intelligence snapshots" \
               --body "Automated intelligence snapshot refresh. Review source health and deployment checks before merging."
           fi
+
+          # Explicit dispatch bypasses GITHUB_TOKEN event suppression.
+          # CI runs on the automation branch with read-only permissions.
+          gh workflow run ci.yml --ref "$BRANCH"
 
   notify:
     needs: [collect, publish]
