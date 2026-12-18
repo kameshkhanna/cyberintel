@@ -85,6 +85,7 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v5
         with:
@@ -105,15 +106,71 @@ jobs:
           COLLECTOR_SHODAN: ${{ needs.collect.outputs.shodan }}
           COLLECTOR_NEWS: ${{ needs.collect.outputs.news }}
         run: python scripts/validate_publish.py
-      - name: Commit validated snapshots
+      - name: Create or update intelligence refresh pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add -- src/data/intel.json src/data/vulnerabilities.json src/data/shodan.json src/data/shodan-history.json src/data/world.json src/data/source-health.json
-          if ! git diff --cached --quiet; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'chore: publish validated intelligence snapshots'
-            git pull --rebase origin main
-            git push origin HEAD:main
+
+          if git diff --cached --quiet; then
+            echo 'No changes relative to main.'
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: update validated intelligence snapshots'
+
+          BRANCH='automation/intelligence-refresh'
+
+          REF="refs/heads/$BRANCH"
+          REMOTE_SHA=$(git ls-remote --heads origin "$REF" | cut -f1)
+          PR_NUMBER=$(gh pr list --base main --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+
+          if [[ -n "$REMOTE_SHA" ]]; then
+            if [[ -z "$PR_NUMBER" ]]; then
+              echo "::error::Automation branch exists without an open PR. Refusing to overwrite it."
+              exit 1
+            fi
+
+            git fetch origin "$REF"
+            FETCHED_SHA=$(git rev-parse FETCH_HEAD)
+
+            if [[ "$FETCHED_SHA" != "$REMOTE_SHA" ]]; then
+              echo "::error::Automation branch changed during inspection."
+              exit 1
+            fi
+
+            BASE=$(git merge-base origin/main "$FETCHED_SHA")
+            COMMIT_COUNT=$(git rev-list --count "$BASE..$FETCHED_SHA")
+            AUTHOR=$(git log -1 --format=%ae "$FETCHED_SHA")
+
+            if [[ "$COMMIT_COUNT" != 1 || "$AUTHOR" != "41898282+github-actions[bot]@users.noreply.github.com" ]]; then
+              echo "::error::Unexpected automation branch history or author."
+              exit 1
+            fi
+
+            ALLOWED='^(src/data/(intel|vulnerabilities|shodan|shodan-history|world|source-health)\.json)$'
+            if git diff --name-only "$BASE" "$FETCHED_SHA" | grep -Ev "$ALLOWED"; then
+              echo "::error::Automation branch contains unexpected files."
+              exit 1
+            fi
+
+            git push --force-with-lease="$REF:$REMOTE_SHA" origin "HEAD:$REF"
+            echo "Updated existing intelligence PR #$PR_NUMBER"
+          else
+            if [[ -n "$PR_NUMBER" ]]; then
+              echo "::error::Open PR exists but its branch is missing."
+              exit 1
+            fi
+
+            git push origin "HEAD:$REF"
+
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "Update validated intelligence snapshots" \
+              --body "Automated intelligence snapshot refresh. Review source health and deployment checks before merging."
           fi
 
   notify:
