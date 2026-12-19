@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-18T20:41:37.158907+00:00",
+  "updated_at": "2026-12-19T17:03:50.447680+00:00",
   "articles": [
+    {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-19T15:26:32+00:00",
+      "category": "Malware"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-19T15:17:34+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-19T12:58:06+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-19T12:24:27+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-19T07:23:54+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-19T06:57:04+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "published_at": "2026-12-19T06:49:06+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Multiple Vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mitel-micollab-and-mivoice-business-solution-virtual-instance-could-allow-for-arbitrary-code-execution_2026-162",
+      "source": "CIS Advisories",
+      "published_at": "2026-12-19T01:08:49+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T22:41:27+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18T21:11:31+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
@@ -226,13 +296,6 @@
       "category": "Cyber news"
     },
     {
-      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-17T18:35:51+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "Germany sends Android device alerts to Keenadu malware victims",
       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
       "source": "BleepingComputer",
@@ -247,67 +310,11 @@
       "category": "Cyber news"
     },
     {
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T15:29:51+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T15:01:11+00:00",
-      "category": "Ransomware"
-    },
-    {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
       "source": "The Hacker News",
       "published_at": "2026-12-17T14:55:00+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T14:49:19+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Redis Development Systems Hacked, Customer Data Exposed",
-      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-      "source": "SecurityWeek",
-      "published_at": "2026-12-17T14:41:17+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T14:27:54+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T14:24:20+00:00",
-      "category": "Cyber news"
-    },
-    {
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "source": "The Hacker News",
-      "published_at": "2026-12-17T13:51:19+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-17T13:24:48+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "Multiple Vulnerabilities in Cisco Products Could Allow for Arbitrary Code Execution",
@@ -546,13 +553,6 @@
       "source": "CIS Advisories",
       "published_at": "2026-12-07T15:51:36+00:00",
       "category": "Vulnerabilities"
-    },
-    {
-      "title": "A Vulnerability in Microsoft Azure API Management Could Allow for Privilege Escalation",
-      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144",
-      "source": "CIS Advisories",
-      "published_at": "2026-12-06T21:18:44+00:00",
-      "category": "Vulnerabilities"
     }
   ],
   "sources": [
@@ -560,19 +560,19 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-18T20:41:37.158907+00:00"
+      "last_success_at": "2026-12-19T17:03:50.447680+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-18T20:41:37.158907+00:00"
+      "last_success_at": "2026-12-19T17:03:50.447680+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-18T20:41:37.158907+00:00"
+      "last_success_at": "2026-12-19T17:03:50.447680+00:00"
     },
     {
       "source": "CISA Advisories",
@@ -584,7 +584,7 @@
       "source": "CIS Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-18T20:41:37.158907+00:00"
+      "last_success_at": "2026-12-19T17:03:50.447680+00:00"
     }
   ]
 }
