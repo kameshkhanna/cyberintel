@@ -99,19 +99,21 @@ def main():
     prior_status = {x.get('source'):x for x in previous.get('sources',[]) if isinstance(x,dict)}
     for source,url in FEEDS.items():
         try:
+            max_bytes = 5_000_000 if source == 'CISA Advisories' else 2_000_000
             request=Request(url,headers={'User-Agent':'CyberIntel-RSS-Reader/0.4 (+https://github.com/kameshkhanna/cyberintel)','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml'})
             with urlopen(request,timeout=18) as resp:
-                if int(resp.headers.get('Content-Length','0')) > 2_000_000:
-                    raise ValueError('feed too large')
-                body=resp.read(2_000_001)
-            if len(body)>2_000_000: raise ValueError('feed too large')
+                if int(resp.headers.get('Content-Length','0')) > max_bytes:
+                    raise ValueError(f'feed exceeds {max_bytes} byte limit')
+                body=resp.read(max_bytes + 1)
+            if len(body)>max_bytes:
+                raise ValueError(f'feed exceeds {max_bytes} byte limit')
             items=parse_items(body,source,now)
             articles.extend(items)
             statuses.append({'source':source,'status':'ok','items':len(items),'last_success_at':now.isoformat()})
             success+=1
             print(f'{source}: {len(items)} dated articles')
         except Exception as exc:
-            print(f'{source}: refresh failed ({type(exc).__name__})',file=sys.stderr)
+            print(f'{source}: refresh failed ({type(exc).__name__}: {str(exc)[:160]})',file=sys.stderr)
             statuses.append({'source':source,'status':'failed','items':0,'last_success_at':prior_status.get(source,{}).get('last_success_at')})
             articles.extend(x for x in old_articles if isinstance(x,dict) and x.get('source')==source)
     if not success:
