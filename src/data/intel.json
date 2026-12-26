@@ -1,8 +1,56 @@
 {
   "source": "CISA KEV",
-  "updated_at": "2026-12-18T20:39:26.733500+00:00",
-  "total": 1861,
+  "updated_at": "2026-12-26T12:58:49.734179+00:00",
+  "total": 1867,
   "items": [
+    {
+      "cveID": "CVE-2026-156442",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "vulnerabilityName": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "dateAdded": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-156441",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "vulnerabilityName": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-144980",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "dateAdded": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-125615",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-145459",
+      "vendorProject": "Apple",
+      "product": "iOS and iPadOS",
+      "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-138442",
+      "vendorProject": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-155117",
       "vendorProject": "Mitel",
@@ -1153,54 +1201,6 @@
       "product": "Multiple Products",
       "vulnerabilityName": "Check Point Multiple Products Improper Certificate Validation Vulnerability",
       "dateAdded": "2026-09-22",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-7273",
-      "vendorProject": "Zyxel",
-      "product": "GS1900 Series Switches",
-      "vulnerabilityName": "Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability",
-      "dateAdded": "2026-09-21",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-53266",
-      "vendorProject": "Linux",
-      "product": "Kernel",
-      "vulnerabilityName": "Linux Kernel Out-of-Bounds Write Vulnerability",
-      "dateAdded": "2026-09-18",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2025-39964",
-      "vendorProject": "Linux",
-      "product": "Kernel",
-      "vulnerabilityName": "Linux Kernel Race Condition Vulnerability",
-      "dateAdded": "2026-09-18",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2025-39682",
-      "vendorProject": "Linux",
-      "product": "Kernel",
-      "vulnerabilityName": "Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "dateAdded": "2026-09-18",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-87886",
-      "vendorProject": "Acronis",
-      "product": "Backup",
-      "vulnerabilityName": "Acronis Backup Incorrect Default Permissions Vulnerability",
-      "dateAdded": "2026-09-16",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-76460",
-      "vendorProject": "Cisco",
-      "product": "Identity Services Engine",
-      "vulnerabilityName": "Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability",
-      "dateAdded": "2026-09-16",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
