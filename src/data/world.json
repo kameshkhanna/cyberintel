@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-26T13:00:54.216506+00:00",
+  "updated_at": "2026-12-26T18:45:44.875991+00:00",
   "articles": [
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-26T16:49:38+00:00",
+      "category": "Cyber news"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-26T15:32:34+00:00",
+      "category": "Vulnerabilities"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-26T14:31:40+00:00",
+      "category": "Cyber news"
+    },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -275,20 +296,6 @@
       "category": "Cyber news"
     },
     {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-23T10:40:05+00:00",
-      "category": "Data breaches"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-23T09:34:17+00:00",
-      "category": "Vulnerabilities"
-    },
-    {
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
       "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
       "source": "SecurityWeek",
@@ -301,13 +308,6 @@
       "source": "SecurityWeek",
       "published_at": "2026-12-23T09:15:10+00:00",
       "category": "Data breaches"
-    },
-    {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-23T08:30:49+00:00",
-      "category": "Cyber news"
     },
     {
       "title": "Multiple Vulnerabilities in ServiceNow AI Platform Could Allow for Arbitrary Code Execution",
@@ -560,19 +560,19 @@
       "source": "BleepingComputer",
       "status": "ok",
       "items": 15,
-      "last_success_at": "2026-12-26T13:00:54.216506+00:00"
+      "last_success_at": "2026-12-26T18:45:44.875991+00:00"
     },
     {
       "source": "SecurityWeek",
       "status": "ok",
       "items": 10,
-      "last_success_at": "2026-12-26T13:00:54.216506+00:00"
+      "last_success_at": "2026-12-26T18:45:44.875991+00:00"
     },
     {
       "source": "The Hacker News",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-26T13:00:54.216506+00:00"
+      "last_success_at": "2026-12-26T18:45:44.875991+00:00"
     },
     {
       "source": "CISA Advisories",
@@ -584,7 +584,7 @@
       "source": "CIS Advisories",
       "status": "ok",
       "items": 18,
-      "last_success_at": "2026-12-26T13:00:54.216506+00:00"
+      "last_success_at": "2026-12-26T18:45:44.875991+00:00"
     }
   ]
 }
