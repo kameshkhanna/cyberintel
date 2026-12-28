@@ -18,3 +18,42 @@
 .hero-analysis,.photo-caption{display:none!important}
 @media(max-width:780px){.hero-visual{margin:0 0 28px}.hero-visual .hero-photo{height:460px}}
 @media(max-width:500px){.hero-visual .hero-photo{height:400px;max-width:100%}.liam-credit{gap:8px;flex-wrap:wrap}}
+
+/* CyberIntel visual refresh — editorial background */
+:root {
+  --ci-midnight: #0b1727;
+  --ci-slate: #142737;
+  --ci-teal: #168b8c;
+  --ci-paper: #f5f7f7;
+  --ci-border: #dfe8eb;
+}
+
+body {
+  background-color: var(--ci-paper);
+  background-image:
+    radial-gradient(
+      ellipse at 85% 5%,
+      rgba(35, 166, 159, 0.075),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 5% 65%,
+      rgba(31, 78, 117, 0.045),
+      transparent 40%
+    );
+  background-repeat: no-repeat;
+}
+
+/* Keep technical surfaces readable */
+pre,
+code {
+  overflow-wrap: break-word;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
