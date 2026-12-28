@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 const {title='CyberIntel | Security intelligence, made useful.',description='Independent cybersecurity reporting, vulnerability intelligence, exposure research and ethical hacking labs.'}=Astro.props;
-const nav=[['Threat Intel','/world/'],['Vulnerabilities','/intel/'],['Exposure','/shodan/'],['Pentest Lab','/pentesting/'],['Detection Library','/detections/'],['Research','/research/'],['Projects','/projects/'],['About','/about/']];
+const nav=[['Start Here','/start-here/'],['Threat Intel','/world/'],['Vulnerabilities','/intel/'],['Exposure','/shodan/'],['Pentest Lab','/pentesting/'],['Detection Library','/detections/'],['Research','/research/'],['Projects','/projects/'],['IR Toolkit','/incident-response/'],['About','/about/']];
 const current=Astro.url.pathname;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
 ---

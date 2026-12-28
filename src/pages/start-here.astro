@@ -1,0 +1,98 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const steps = [
+  {
+    title: 'Understand cybersecurity',
+    description: 'Learn how threats, vulnerabilities, attackers and defenders relate to one another.',
+    href: '/methodology/',
+    action: 'Understand our approach',
+  },
+  {
+    title: 'Explore a real cyber threat',
+    description: 'Read current cybersecurity headlines. Check the original source and understand what happened.',
+    href: '/world/',
+    action: 'Explore cyber news',
+  },
+  {
+    title: 'Learn about vulnerabilities',
+    description: 'Discover what a CVE is, why exploited vulnerabilities matter and how organisations reduce risk.',
+    href: '/intel/',
+    action: 'Explore vulnerabilities',
+  },
+  {
+    title: 'Explore ethical hacking',
+    description: 'Understand security testing through authorised labs and documented examples.',
+    href: '/pentesting/',
+    action: 'Explore practical labs',
+  },
+];
+---
+
+<Layout
+  title="Start Here — Learn Cybersecurity | CyberIntel"
+  description="A beginner-friendly introduction to cybersecurity, real-world threats, vulnerabilities and practical security learning."
+>
+  <main class="shell beginner-page">
+    <header class="beginner-intro">
+      <p class="eyebrow">CYBERINTEL / BEGINNER GUIDE</p>
+      <h1>New to cybersecurity? <em>Start here.</em></h1>
+      <p>
+        CyberIntel helps you explore cybersecurity using real information.
+        You don't need to understand technical terminology before you begin.
+        Follow these steps to explore threats, vulnerabilities and defensive security.
+      </p>
+    </header>
+
+    <section aria-labelledby="path-title">
+      <h2 id="path-title">Your learning pathway</h2>
+      <div class="learning-grid">
+        {steps.map((step, index) => (
+          <article class="learning-card">
+            <span class="eyebrow">STEP {String(index + 1).padStart(2, '0')}</span>
+            <h3>{step.title}</h3>
+            <p>{step.description}</p>
+            <a href={step.href}>{step.action} ↗</a>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="glossary" aria-labelledby="glossary-title">
+      <h2 id="glossary-title">Useful cybersecurity terms</h2>
+      <dl>
+        <dt>Cyber threat</dt>
+        <dd>Something that could cause harm to computers, networks or information.</dd>
+        <dt>Vulnerability</dt>
+        <dd>A weakness that might allow a security problem to occur.</dd>
+        <dt>CVE</dt>
+        <dd>A public identifier used to refer to a specific disclosed vulnerability.</dd>
+        <dt>Threat intelligence</dt>
+        <dd>Information used to understand security threats and support defensive decisions.</dd>
+        <dt>Shodan</dt>
+        <dd>A search engine that indexes publicly accessible internet-connected services.</dd>
+      </dl>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .beginner-page{padding-top:64px;padding-bottom:90px}
+  .beginner-intro{max-width:790px;margin-bottom:55px}
+  .beginner-intro h1{font-size:clamp(36px,5vw,62px);line-height:1.1}
+  .beginner-intro p{line-height:1.8}
+  .learning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px;margin-bottom:60px}
+  .learning-card{padding:28px;border:1px solid #dce5ed;border-radius:14px;background:#f7fafc}
+  .learning-card h3{font-size:23px;margin:15px 0}
+  .learning-card p{line-height:1.7;color:#536679}
+  .learning-card a{color:#087b7b;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+  .glossary{max-width:850px}
+  .glossary dl{display:grid;grid-template-columns:190px 1fr;gap:16px 22px;line-height:1.7}
+  .glossary dt{font-weight:750}
+  .glossary dd{margin:0;color:#536679}
+  @media(max-width:700px){
+    .learning-grid{grid-template-columns:1fr}
+    .glossary dl{grid-template-columns:1fr;gap:6px}
+    .glossary dd{margin-bottom:14px}
+  }
+</style>
