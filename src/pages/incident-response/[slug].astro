@@ -1,4 +1,5 @@
 ---
+import Layout from '../../layouts/Layout.astro';
 const topics = [
   {
     slug: 'host-triage',
@@ -126,72 +127,287 @@ if (!topic) {
 
 ---
 
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={`CyberIntel IR Kit: ${topic.title} evidence guide.`} />
-    <title>{topic.title} | CyberIntel Incident Response</title>
-    <style>
-      :root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#e7eef8;background:#090e1b}
-      body{margin:0}
-      main{max-width:940px;margin:auto;padding:3rem 1.25rem 6rem}
-      a{color:#66d8e6}
-      .back{display:inline-block;margin-bottom:2.5rem}
-      .eyebrow{color:#87a2ba;text-transform:uppercase;letter-spacing:.13em;font-size:.75rem}
-      h1{font-size:clamp(2.3rem,5vw,4rem);margin:.6rem 0}
-      .lead{font-size:1.12rem;line-height:1.7;color:#b6c5d6;max-width:720px}
-      .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin:2rem 0}
-      section{padding:1.5rem;background:#121c2d;border:1px solid #2e3d56;border-radius:12px}
-      section h2{margin-top:0;font-size:1.3rem}
-      li{margin:.8rem 0;line-height:1.6;color:#c5d3e1}
-      ul{padding-left:1.3rem}
-      .notice{border-left:3px solid #5ce0ca;padding:1rem 1.3rem;background:#122732;line-height:1.7}
-      .actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
-      .actions a{padding:.9rem 1.2rem;border:1px solid #456077;border-radius:8px;text-decoration:none}
-      .actions a:hover{border-color:#5ce0ca}
-      @media(max-width:700px){.grid{grid-template-columns:1fr}}
-    </style>
-  </head>
-  <body>
-    <main>
-      <a class="back" href="/incident-response/">← Back to Incident Response</a>
+<Layout
+  title={`${topic.title} | CyberIntel IR`}
+  description={`${topic.intro} CyberIntel incident-response evidence guide.`}
+>
+  <div class="ir-guide">
 
-      <p class="eyebrow">CyberIntel / Incident Response / Evidence Guide</p>
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href="/incident-response/">CyberIntel IR</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{topic.title}</span>
+    </nav>
+
+    <header class="guide-header">
+      <p class="eyebrow">CYBERINTEL IR / EVIDENCE GUIDE</p>
       <h1>{topic.title}</h1>
-      <p class="lead">{topic.intro}</p>
+      <p class="intro">{topic.intro}</p>
+      <span class="prototype">Experimental prototype · Lab validation required</span>
+    </header>
 
-      <div class="grid">
-        <section>
-          <h2>Evidence covered</h2>
-          <ul>{topic.evidence.map(item => <li>{item}</li>)}</ul>
-        </section>
+    <div class="guide-grid">
 
-        <section>
-          <h2>Questions for investigators</h2>
-          <ul>{topic.investigate.map(item => <li>{item}</li>)}</ul>
-        </section>
-      </div>
+      <section class="guide-card" aria-labelledby="evidence-title">
+        <div class="card-label">01 / EVIDENCE</div>
+        <h2 id="evidence-title">Evidence covered</h2>
+        <p>Key evidence categories relevant to this investigation.</p>
 
-      <div class="notice">
-        <strong>Investigation note:</strong> {topic.caution}
-      </div>
+        <ul>
+          {topic.evidence.map(item => <li>{item}</li>)}
+        </ul>
+      </section>
 
-      <p class="lead">
+      <section class="guide-card" aria-labelledby="investigate-title">
+        <div class="card-label">02 / INVESTIGATION</div>
+        <h2 id="investigate-title">Questions for investigators</h2>
+        <p>Use these questions to guide evidence interpretation.</p>
+
+        <ul>
+          {topic.investigate.map(item => <li>{item}</li>)}
+        </ul>
+      </section>
+
+    </div>
+
+    <section class="investigation-note" aria-label="Investigation caution">
+      <h2>Investigation note</h2>
+      <p>{topic.caution}</p>
+    </section>
+
+    <section class="prototype-notice">
+      <h2>About CyberIntel IR</h2>
+      <p>
         These guides describe the intended collection scope of the
-        experimental CyberIntel IR Kit. They do not display evidence
-        from a real endpoint or establish that every feature has
-        been validated on Windows.
+        experimental CyberIntel IR project. They do not display evidence
+        from a real endpoint or establish that every collection feature
+        has been validated on Windows.
       </p>
+    </section>
 
-      <div class="actions">
-        <a href="/incident-response/">Explore other topics</a>
-        <a href="/tools/CyberIntel-IR.ps1" download>Download prototype script ↓</a>
-        <a href="https://github.com/kameshkhanna/cyberintel/tree/main/projects/incident-response">
-          View source and documentation ↗
-        </a>
+    <section class="guide-explore" aria-labelledby="explore-title">
+      <h2 id="explore-title">Explore other evidence guides</h2>
+      <div class="topic-links">
+        {topics.filter(item => item.slug !== topic.slug).map(item =>
+          <a href={`/incident-response/${item.slug}/`}>
+            <span>{item.title}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        )}
       </div>
-    </main>
-  </body>
-</html>
+    </section>
+
+    <div class="guide-actions">
+      <a class="action-primary" href="/incident-response/">
+        ← Back to CyberIntel IR
+      </a>
+      <a class="action-secondary" href="/tools/CyberIntel-IR.ps1" download>
+        Download prototype script ↓
+      </a>
+      <a
+        class="action-secondary"
+        href="https://github.com/kameshkhanna/cyberintel/tree/main/projects/incident-response"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Source and documentation ↗
+      </a>
+    </div>
+
+  </div>
+</Layout>
+
+<style>
+  .ir-guide {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 42px 24px 90px;
+    color: #16283a;
+  }
+
+  .breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 45px;
+  }
+
+  .breadcrumbs a {
+    color: #146b78;
+    text-decoration: none;
+  }
+
+  .breadcrumbs a:hover {
+    text-decoration: underline;
+  }
+
+  .guide-header {
+    max-width: 820px;
+    margin-bottom: 42px;
+  }
+
+  .eyebrow, .card-label {
+    color: #137c83;
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: .12em;
+  }
+
+  .guide-header h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.1;
+    margin: 15px 0 22px;
+    color: #142638;
+  }
+
+  .intro {
+    font-size: 19px;
+    line-height: 1.7;
+    color: #526579;
+  }
+
+  .prototype {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 12px;
+    color: #526579;
+    border: 1px solid #d4e1e8;
+    border-radius: 30px;
+    padding: 8px 13px;
+  }
+
+  .guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .guide-card {
+    background: #ffffff;
+    border: 1px solid #dce5ed;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(20, 38, 56, .04);
+  }
+
+  .guide-card h2,
+  .investigation-note h2,
+  .prototype-notice h2,
+  .guide-explore h2 {
+    font-size: 23px;
+    margin: 12px 0;
+    color: #142638;
+  }
+
+  .guide-card p,
+  .prototype-notice p,
+  .investigation-note p {
+    color: #526579;
+    line-height: 1.7;
+  }
+
+  .guide-card ul {
+    padding-left: 22px;
+    margin-top: 25px;
+  }
+
+  .guide-card li {
+    margin-bottom: 15px;
+    line-height: 1.65;
+    color: #344b61;
+  }
+
+  .guide-card li::marker {
+    color: #168b8c;
+  }
+
+  .investigation-note {
+    margin-top: 24px;
+    padding: 25px 30px;
+    background: #e8f5f4;
+    border-left: 4px solid #168b8c;
+    border-radius: 10px;
+  }
+
+  .prototype-notice {
+    margin-top: 24px;
+    padding: 25px 30px;
+    border: 1px solid #dce5ed;
+    border-radius: 12px;
+  }
+
+  .guide-explore {
+    margin-top: 50px;
+  }
+
+  .topic-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  .topic-links a {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #dce5ed;
+    border-radius: 10px;
+    padding: 18px;
+    color: #174d5a;
+    text-decoration: none;
+    font-weight: 650;
+  }
+
+  .topic-links a:hover,
+  .topic-links a:focus-visible {
+    border-color: #168b8c;
+    background: #effaf8;
+  }
+
+  .guide-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 45px;
+  }
+
+  .guide-actions a {
+    padding: 13px 18px;
+    border-radius: 9px;
+    font-weight: 650;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .action-primary {
+    background: #126f73;
+    color: #ffffff;
+  }
+
+  .action-secondary {
+    border: 1px solid #bfcfd9;
+    color: #24576a;
+  }
+
+  @media (max-width: 700px) {
+    .ir-guide {
+      padding: 26px 16px 65px;
+    }
+
+    .guide-grid,
+    .topic-links {
+      grid-template-columns: 1fr;
+    }
+
+    .guide-card {
+      padding: 22px;
+    }
+  }
+</style>
