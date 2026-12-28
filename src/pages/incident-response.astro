@@ -1,0 +1,48 @@
+---
+// Copy to src/pages/incident-response.astro and adapt to the site's layout.
+const title = 'Incident Response & DFIR | CyberIntel';
+const features = [
+  ['Host triage', 'Operating system, patches, users, processes and services'],
+  ['Network evidence', 'TCP/UDP endpoints, DNS cache, routes and adapters'],
+  ['Persistence', 'Run keys, scheduled tasks, startup items and WMI subscriptions'],
+  ['Security telemetry', 'Defender configuration and recent Windows events'],
+  ['Evidence integrity', 'Per-file SHA-256 manifest and archive checksum'],
+  ['Controlled scope', 'Optional sensitive collection requires explicit consent'],
+];
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content="CyberIntel Windows incident response triage toolkit: security telemetry, persistence, host evidence and SHA-256 manifests." />
+    <style>
+      :root {font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#e7eef8;background:#090e1b}
+      body {margin:0} main {max-width:1050px;margin:auto;padding:5rem 1.25rem}
+      a {color:#66d8e6} .eyebrow {letter-spacing:.13em;color:#8ca3bb;text-transform:uppercase;font-size:.8rem}
+      h1 {font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.08;margin:.65rem 0}
+      .lead {color:#b6c5d6;font-size:1.1rem;max-width:720px;line-height:1.65}
+      .actions {display:flex;flex-wrap:wrap;gap:.8rem;margin:2rem 0}
+      .primary,.secondary {padding:.85rem 1.3rem;border-radius:.65rem;text-decoration:none;font-weight:700}
+      .primary {background:#5ce0ca;color:#09221e}.secondary {border:1px solid #56677e;color:#e7eef8}
+      .grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:1rem;margin:2rem 0}
+      article {border:1px solid #2e3d56;background:#121c2d;border-radius:.8rem;padding:1.25rem}
+      article p {color:#b6c5d6;line-height:1.55} .note{color:#b6c5d6;border-top:1px solid #2e3d56;margin-top:2rem;padding-top:1.2rem}
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">CyberIntel / Incident Response &amp; DFIR / Prototype v0.1.0</p>
+      <h1>Collect evidence.<br />Preserve context.</h1>
+      <p class="lead">CyberIntel IR Kit is an experimental, local-only Windows triage collector with reproducible evidence manifests, readable CSV output and explicit boundaries around sensitive collection.</p>
+      <div class="actions">
+        <a class="primary" href="/tools/CyberIntel-IR.ps1" download>Download PowerShell script</a>
+        <a class="secondary" href="https://github.com/kameshkhanna/cyberintel">View project source</a>
+      </div>
+      <div class="grid">
+        {features.map(([heading,description]) => <article><h2>{heading}</h2><p>{description}</p></article>)}
+      </div>
+      <p class="note"><strong>Prototype notice:</strong> Lab testing and independent code review are required before operational use. Authorised systems only. Never upload real evidence to a public repository. Inspired by <a href="https://github.com/alankalix/NovaTrace-IR-Kit">NovaTrace IR Kit by Prasanth</a> (BSD-3-Clause); this is a separate project and is not endorsed by NovaTrace.</p>
+    </main>
+  </body>
+</html>
