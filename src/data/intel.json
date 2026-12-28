@@ -1,8 +1,32 @@
 {
   "source": "CISA KEV",
-  "updated_at": "2026-12-26T19:14:29.748678+00:00",
-  "total": 1867,
+  "updated_at": "2026-12-28T23:50:06.808222+00:00",
+  "total": 1870,
   "items": [
+    {
+      "cveID": "CVE-2026-155261",
+      "vendorProject": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-152654",
+      "vendorProject": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-139968",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
+      "dateAdded": "2026-12-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-156442",
       "vendorProject": "Quantum",
@@ -1176,30 +1200,6 @@
       "vendorProject": "F5",
       "product": "BIG-IP APM",
       "vulnerabilityName": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
-      "dateAdded": "2026-09-22",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-93952",
-      "vendorProject": "Arista",
-      "product": "VeloCloud Orchestrator",
-      "vulnerabilityName": "Arista VeloCloud Orchestrator Improper Input Validation Vulnerability",
-      "dateAdded": "2026-09-22",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-93616",
-      "vendorProject": "Check Point",
-      "product": "Multiple Products",
-      "vulnerabilityName": "Check Point Multiple Products Path Traversal Vulnerability",
-      "dateAdded": "2026-09-22",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-85102",
-      "vendorProject": "Check Point",
-      "product": "Multiple Products",
-      "vulnerabilityName": "Check Point Multiple Products Improper Certificate Validation Vulnerability",
       "dateAdded": "2026-09-22",
       "knownRansomwareCampaignUse": "Unknown"
     }
