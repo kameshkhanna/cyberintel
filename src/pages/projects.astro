@@ -1,4 +1,144 @@
 ---
 import Layout from '../layouts/Layout.astro';
 ---
-<Layout title="Projects | CyberIntel"><div class="shell"><section class="hero"><span class="tag">SECURITY ENGINEERING</span><h1>Projects & <span class="accent">Detection Engineering</span></h1><p>This area is prepared for your original projects, scripts, KQL detections, Sigma rules and lab reports.</p></section><section class="cards"><div class="card"><h3>Microsoft Sentinel & KQL</h3><p>Share sanitised threat-hunting queries and explain their data prerequisites.</p></div><div class="card"><h3>Security Automation</h3><p>Publish vetted Python and PowerShell utilities, with safe example inputs.</p></div><div class="card"><h3>Red ↔ Blue Lab Reports</h3><p>Map simulated attack paths to Defender events, logging and remediation.</p></div></section></div></Layout>
+
+<Layout
+  title="Cybersecurity Projects | CyberIntel"
+  description="Explore original CyberIntel security engineering projects, API security labs, detection research and technical write-ups."
+>
+  <div class="shell">
+    <section class="hero">
+      <span class="tag">SECURITY ENGINEERING / HANDS-ON RESEARCH</span>
+      <h1>Cybersecurity <span class="accent">Projects</span></h1>
+      <p>
+        Explore practical cybersecurity projects, documented security
+        experiments and defensive engineering research. Completed
+        lab demonstrations are distinguished from planned work.
+      </p>
+    </section>
+
+    <section class="section" aria-labelledby="featured-title">
+      <h2 id="featured-title">Featured project</h2>
+
+      <a class="featured-project" href="/projects/api-security-lab/">
+        <span class="tag">API SECURITY · OWASP API1:2023</span>
+
+        <h3>CyberIntel API Security Lab</h3>
+
+        <p>
+          An original, localhost-only demonstration of Broken Object
+          Level Authorisation (BOLA), using synthetic user accounts
+          and order records.
+        </p>
+
+        <p>
+          Compare vulnerable and secured API responses, examine the
+          root cause and review four automated security tests.
+        </p>
+
+        <div class="project-tags">
+          <span>Python</span>
+          <span>HTTP API</span>
+          <span>Authorisation</span>
+          <span>4 passing tests</span>
+        </div>
+
+        <strong class="project-action">Read the case study →</strong>
+      </a>
+    </section>
+
+    <section class="section" aria-labelledby="upcoming-title">
+      <h2 id="upcoming-title">Other research areas</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Microsoft Sentinel & KQL</h3>
+          <p>
+            Threat-hunting queries, detection logic and relevant
+            data prerequisites.
+          </p>
+          <small>Further write-ups planned</small>
+        </div>
+
+        <div class="card">
+          <h3>Security Automation</h3>
+          <p>
+            Python and PowerShell security utilities with documented
+            usage and safe example inputs.
+          </p>
+          <small>Further write-ups planned</small>
+        </div>
+
+        <div class="card">
+          <h3>Red ↔ Blue Lab Reports</h3>
+          <p>
+            Controlled attack simulations mapped to defensive telemetry,
+            detection opportunities and remediation.
+          </p>
+          <small>Further write-ups planned</small>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>
+
+<style>
+  .featured-project {
+    display: block;
+    background: #ffffff;
+    border: 1px solid #dce5ed;
+    border-radius: 15px;
+    padding: clamp(22px, 4vw, 38px);
+    text-decoration: none;
+    color: #182b3b;
+    transition: border-color .2s, transform .2s, box-shadow .2s;
+  }
+
+  .featured-project:hover {
+    border-color: #168b8c;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 26px rgba(20, 38, 56, .08);
+  }
+
+  .featured-project:focus-visible {
+    outline: 3px solid #168b8c;
+    outline-offset: 4px;
+  }
+
+  .featured-project h3 {
+    font-size: clamp(24px, 3vw, 32px);
+    margin: 18px 0;
+    color: #142638;
+  }
+
+  .featured-project p {
+    color: #526579;
+    line-height: 1.75;
+    max-width: 800px;
+  }
+
+  .project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 22px 0;
+  }
+
+  .project-tags span {
+    background: #e8f5f4;
+    color: #176a70;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 650;
+  }
+
+  .project-action {
+    color: #087d80;
+    font-weight: 750;
+  }
+
+  .card small {
+    color: #66788a;
+  }
+</style>

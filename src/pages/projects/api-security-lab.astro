@@ -1,0 +1,126 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const results = [
+  { test: 'Alice reads her own order', mode: 'Secure', response: '200 OK', outcome: 'Authorised' },
+  { test: "Alice reads Bob's order", mode: 'Vulnerable', response: '200 OK', outcome: 'BOLA demonstrated' },
+  { test: "Alice reads Bob's order", mode: 'Secure', response: '403 Forbidden', outcome: 'Access denied' },
+  { test: 'Alice requests unknown order', mode: 'Secure', response: '404 Not Found', outcome: 'Not found' },
+];
+---
+
+<Layout
+  title="API Security Lab — BOLA Case Study | CyberIntel"
+  description="Original CyberIntel API security lab demonstrating broken object level authorisation and its remediation."
+>
+  <div class="shell case-study">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a> /
+      <a href="/projects/">Projects</a> /
+      <span>API Security Lab</span>
+    </nav>
+
+    <header>
+      <span class="tag">ORIGINAL SECURITY RESEARCH / API SECURITY</span>
+      <h1>API Security Lab: <span class="accent">Broken Object Level Authorisation</span></h1>
+      <p class="lead">
+        A controlled, localhost-only demonstration showing how an API
+        can expose another user's records when it fails to enforce
+        object-level authorisation.
+      </p>
+      <p class="meta">OWASP API1:2023 · Python · HTTP · Automated security testing</p>
+    </header>
+
+    <section class="panel">
+      <h2>The security problem</h2>
+      <p>
+        In vulnerable mode, Alice requests order 1002, which belongs to Bob.
+        The API returns the record without checking its owner.
+      </p>
+      <pre><code>GET /api/orders/1002
+X-Lab-User: alice
+
+HTTP/1.0 200 OK
+
+{'\u007b"id":"1002","owner":"bob","item":"Monitor"\u007d'}</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>The remediation</h2>
+      <p>
+        Secure mode checks that the requesting user owns the requested
+        order before returning its contents.
+      </p>
+      <pre><code>GET /api/orders/1002
+X-Lab-User: alice
+
+HTTP/1.0 403 Forbidden
+
+{'\u007b"error":"Access denied"\u007d'}</code></pre>
+    </section>
+
+    <section class="panel">
+      <h2>Verified lab results</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Test</th><th>Mode</th><th>HTTP result</th><th>Outcome</th></tr>
+          </thead>
+          <tbody>
+            {results.map(result => (
+              <tr>
+                <td>{result.test}</td>
+                <td>{result.mode}</td>
+                <td>{result.response}</td>
+                <td>{result.outcome}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>Four automated tests passed on 28 December 2026.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Scope and limitations</h2>
+      <p>
+        This is a deliberately vulnerable educational API using synthetic
+        users and orders. The X-Lab-User header simulates identity and
+        is not real authentication. No third-party systems were tested.
+      </p>
+      <p>
+        The project demonstrates object ownership enforcement, not a
+        complete production authentication or authorisation architecture.
+      </p>
+    </section>
+
+    <div class="actions">
+      <a href="https://github.com/kameshkhanna/cyberintel/tree/main/labs/api-security">
+        View lab source and tests ↗
+      </a>
+      <a href="/pentesting/web-application-testing/">
+        Explore web application testing →
+      </a>
+    </div>
+  </div>
+</Layout>
+
+<style>
+  .case-study{padding-top:40px;padding-bottom:90px;max-width:1100px}
+  .breadcrumb{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:45px;color:#64748b;font-size:13px}
+  .breadcrumb a,.actions a{color:#087d80}
+  h1{font-size:clamp(34px,5vw,55px);line-height:1.13;margin:18px 0}
+  .lead{font-size:19px;line-height:1.75;color:#53677b;max-width:850px}
+  .meta{color:#64748b}
+  .panel{background:#fff;border:1px solid #dce5ed;border-radius:14px;padding:28px;margin:22px 0}
+  .panel h2{font-size:24px;color:#15293a;margin-top:0}
+  .panel p{color:#526579;line-height:1.75}
+  pre{background:#101c2c;color:#d1f5ed;border-radius:10px;padding:20px;overflow-x:auto;font-size:13px;line-height:1.65}
+  .table-wrap{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;font-size:14px}
+  th,td{padding:13px;text-align:left;border-bottom:1px solid #dce5ed}
+  th{color:#1e4656}
+  td{color:#435c70}
+  .actions{display:flex;gap:24px;flex-wrap:wrap;margin-top:35px;font-weight:700}
+  @media(max-width:650px){.panel{padding:18px}}
+</style>
