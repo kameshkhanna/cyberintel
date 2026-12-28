@@ -27,22 +27,36 @@ const features = [
       .primary {background:#5ce0ca;color:#09221e}.secondary {border:1px solid #56677e;color:#e7eef8}
       .grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:1rem;margin:2rem 0}
       article {border:1px solid #2e3d56;background:#121c2d;border-radius:.8rem;padding:1.25rem}
-      article p {color:#b6c5d6;line-height:1.55} .note{color:#b6c5d6;border-top:1px solid #2e3d56;margin-top:2rem;padding-top:1.2rem}
+      article p {color:#b6c5d6;line-height:1.55}
+       .feature-link{display:block;color:inherit;text-decoration:none;border-radius:.8rem}
+       .feature-link article{height:100%;box-sizing:border-box;transition:border-color .2s,transform .2s}
+       .feature-link:hover article,.feature-link:focus-visible article{border-color:#5ce0ca;transform:translateY(-3px)}
+       .feature-link:focus-visible{outline:3px solid #5ce0ca;outline-offset:4px}
+       .learn-more{display:block;margin-top:1rem;color:#5ce0ca;font-size:.9rem} .note{color:#b6c5d6;border-top:1px solid #2e3d56;margin-top:2rem;padding-top:1.2rem}
     </style>
   </head>
   <body>
     <main>
       <p class="eyebrow">CyberIntel / Incident Response &amp; DFIR / Prototype v0.1.0</p>
       <h1>Collect evidence.<br />Preserve context.</h1>
-      <p class="lead">CyberIntel IR Kit is an experimental, local-only Windows triage collector with reproducible evidence manifests, readable CSV output and explicit boundaries around sensitive collection.</p>
+      <p class="lead">CyberIntel IR is an experimental, local-only Windows triage collector with reproducible evidence manifests, readable CSV output and explicit boundaries around sensitive collection.</p>
       <div class="actions">
         <a class="primary" href="/tools/CyberIntel-IR.ps1" download>Download PowerShell script</a>
         <a class="secondary" href="https://github.com/kameshkhanna/cyberintel">View project source</a>
       </div>
       <div class="grid">
-        {features.map(([heading,description]) => <article><h2>{heading}</h2><p>{description}</p></article>)}
+        {features.map(([heading,description]) => {
+          const slug = heading.toLowerCase().replaceAll(' ', '-');
+          return <a class="feature-link" href={`/incident-response/${slug}/`}>
+            <article>
+              <h2>{heading} <span aria-hidden="true">↗</span></h2>
+              <p>{description}</p>
+              <strong class="learn-more">Explore this topic →</strong>
+            </article>
+          </a>;
+        })}
       </div>
-      <p class="note"><strong>Prototype notice:</strong> Lab testing and independent code review are required before operational use. Authorised systems only. Never upload real evidence to a public repository. Inspired by <a href="https://github.com/alankalix/NovaTrace-IR-Kit">NovaTrace IR Kit by Prasanth</a> (BSD-3-Clause); this is a separate project and is not endorsed by NovaTrace.</p>
+      <p class="note"><strong>Prototype notice:</strong> Lab testing and independent code review are required before operational use. Authorised systems only. Never upload real evidence to a public repository. See the <a href="https://github.com/kameshkhanna/cyberintel/tree/main/projects/incident-response">project documentation</a> for attribution, licensing and technical limitations.</p>
     </main>
   </body>
 </html>

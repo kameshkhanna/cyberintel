@@ -1,0 +1,197 @@
+---
+const topics = [
+  {
+    slug: 'host-triage',
+    title: 'Host triage',
+    intro: 'Understand the operating system and the activity taking place on a Windows endpoint.',
+    evidence: [
+      'Operating system and installed patch information',
+      'Local user and system context',
+      'Running processes and their associated metadata',
+      'Windows service configuration and state',
+    ],
+    investigate: [
+      'Are there unexpected processes or services?',
+      'Is the machine missing relevant security updates?',
+      'Do account or process details suggest unusual activity?',
+    ],
+    caution: 'A process or service name alone does not establish malicious activity. Correlate findings with trusted baselines and other telemetry.',
+  },
+  {
+    slug: 'network-evidence',
+    title: 'Network evidence',
+    intro: 'Review network activity and configuration to identify connections that warrant investigation.',
+    evidence: [
+      'TCP and UDP endpoint information',
+      'DNS cache entries',
+      'Network routes',
+      'Network adapter configuration',
+    ],
+    investigate: [
+      'Are connections associated with unexpected processes or destinations?',
+      'Do DNS entries correspond to known business activity?',
+      'Are routes or adapters inconsistent with the expected configuration?',
+    ],
+    caution: 'Network snapshots are time-sensitive. An absent connection does not prove that communication never occurred.',
+  },
+  {
+    slug: 'persistence',
+    title: 'Persistence',
+    intro: 'Examine Windows mechanisms that can be used to start software automatically.',
+    evidence: [
+      'Registry Run keys',
+      'Scheduled tasks',
+      'Startup items',
+      'WMI event subscriptions',
+    ],
+    investigate: [
+      'Do entries reference unfamiliar executable paths?',
+      'Are scheduled tasks running with unexpected identities?',
+      'Were startup mechanisms changed near the suspected incident time?',
+    ],
+    caution: 'Many legitimate applications use persistence mechanisms. Investigate provenance and behaviour before classifying an entry as malicious.',
+  },
+  {
+    slug: 'security-telemetry',
+    title: 'Security telemetry',
+    intro: 'Use endpoint security configuration and Windows events to establish investigative context.',
+    evidence: [
+      'Microsoft Defender configuration information',
+      'Recent Windows event summaries',
+      'Available security-related system observations',
+    ],
+    investigate: [
+      'Are expected protection settings enabled?',
+      'Do relevant events align with the investigation timeline?',
+      'Are there gaps in available security telemetry?',
+    ],
+    caution: 'The prototype captures selected event summaries, not a complete forensic event-log acquisition. Missing events are not evidence of absence.',
+  },
+  {
+    slug: 'evidence-integrity',
+    title: 'Evidence integrity',
+    intro: 'Understand how checksums can help establish whether collected evidence changed after collection.',
+    evidence: [
+      'A SHA-256 checksum for collected files',
+      'A file manifest describing the collected artefacts',
+      'An archive checksum for the collection package',
+    ],
+    investigate: [
+      'Do current file hashes match the recorded manifest?',
+      'Are all expected files present?',
+      'Were transfer, storage and access actions documented?',
+    ],
+    caution: 'Hashes establish byte-level consistency, not forensic authenticity or a complete chain of custody. Independent validation is still necessary.',
+  },
+  {
+    slug: 'controlled-scope',
+    title: 'Controlled scope',
+    intro: 'Keep evidence collection authorised, proportionate and aligned with the investigation objective.',
+    evidence: [
+      'Defined collection categories',
+      'Explicit consent requirements for optional sensitive collection',
+      'Local handling of collected data',
+      'Documented operational boundaries',
+    ],
+    investigate: [
+      'Has collection been explicitly authorised?',
+      'Is each evidence category necessary for the case?',
+      'Are evidence storage and retention properly controlled?',
+    ],
+    caution: 'Do not run the prototype on production endpoints without appropriate approval, lab validation and independent review.',
+  },
+];
+
+export function getStaticPaths() {
+  const slugs = [
+    'host-triage',
+    'network-evidence',
+    'persistence',
+    'security-telemetry',
+    'evidence-integrity',
+    'controlled-scope',
+  ];
+
+  return slugs.map(slug => ({
+    params: { slug },
+  }));
+}
+
+const topic = topics.find(item => item.slug === Astro.params.slug);
+
+if (!topic) {
+  throw new Error(`Unknown Incident Response topic: ${Astro.params.slug}`);
+}
+
+
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={`CyberIntel IR Kit: ${topic.title} evidence guide.`} />
+    <title>{topic.title} | CyberIntel Incident Response</title>
+    <style>
+      :root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#e7eef8;background:#090e1b}
+      body{margin:0}
+      main{max-width:940px;margin:auto;padding:3rem 1.25rem 6rem}
+      a{color:#66d8e6}
+      .back{display:inline-block;margin-bottom:2.5rem}
+      .eyebrow{color:#87a2ba;text-transform:uppercase;letter-spacing:.13em;font-size:.75rem}
+      h1{font-size:clamp(2.3rem,5vw,4rem);margin:.6rem 0}
+      .lead{font-size:1.12rem;line-height:1.7;color:#b6c5d6;max-width:720px}
+      .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin:2rem 0}
+      section{padding:1.5rem;background:#121c2d;border:1px solid #2e3d56;border-radius:12px}
+      section h2{margin-top:0;font-size:1.3rem}
+      li{margin:.8rem 0;line-height:1.6;color:#c5d3e1}
+      ul{padding-left:1.3rem}
+      .notice{border-left:3px solid #5ce0ca;padding:1rem 1.3rem;background:#122732;line-height:1.7}
+      .actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+      .actions a{padding:.9rem 1.2rem;border:1px solid #456077;border-radius:8px;text-decoration:none}
+      .actions a:hover{border-color:#5ce0ca}
+      @media(max-width:700px){.grid{grid-template-columns:1fr}}
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="/incident-response/">← Back to Incident Response</a>
+
+      <p class="eyebrow">CyberIntel / Incident Response / Evidence Guide</p>
+      <h1>{topic.title}</h1>
+      <p class="lead">{topic.intro}</p>
+
+      <div class="grid">
+        <section>
+          <h2>Evidence covered</h2>
+          <ul>{topic.evidence.map(item => <li>{item}</li>)}</ul>
+        </section>
+
+        <section>
+          <h2>Questions for investigators</h2>
+          <ul>{topic.investigate.map(item => <li>{item}</li>)}</ul>
+        </section>
+      </div>
+
+      <div class="notice">
+        <strong>Investigation note:</strong> {topic.caution}
+      </div>
+
+      <p class="lead">
+        These guides describe the intended collection scope of the
+        experimental CyberIntel IR Kit. They do not display evidence
+        from a real endpoint or establish that every feature has
+        been validated on Windows.
+      </p>
+
+      <div class="actions">
+        <a href="/incident-response/">Explore other topics</a>
+        <a href="/tools/CyberIntel-IR.ps1" download>Download prototype script ↓</a>
+        <a href="https://github.com/kameshkhanna/cyberintel/tree/main/projects/incident-response">
+          View source and documentation ↗
+        </a>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,6 +1,6 @@
-# CyberIntel IR Kit (prototype v0.1.0)
+# CyberIntel IR (prototype v0.1.0)
 
-An **independently implemented Windows live-response triage collector**, informed by the categories and operational approach in [NovaTrace IR Kit](https://github.com/alankalix/NovaTrace-IR-Kit). It is **not** a rebranded copy, an official NovaTrace release, or a validated forensic acquisition tool.
+An **independently implemented Windows live-response triage collector** for authorised incident-response investigations. This experimental prototype has not been validated as a forensic acquisition tool. See the Attribution section for acknowledgements and licensing information.
 
 **Status:** prototype / lab validation required. This package was prepared on Linux and **has not been executed on Windows**.
 
@@ -56,4 +56,4 @@ When the PowerShell file is updated by an approved PR to `main`, Cloudflare Page
 
 ## Attribution
 
-Inspired by NovaTrace IR Kit, authored by Prasanth and distributed under BSD-3-Clause: https://github.com/alankalix/NovaTrace-IR-Kit. CyberIntel IR Kit is a separate implementation and is not affiliated with or endorsed by NovaTrace. See the local `LICENSE` file.
+Inspired by NovaTrace IR Kit, authored by Prasanth and distributed under BSD-3-Clause: https://github.com/alankalix/NovaTrace-IR-Kit. CyberIntel IR is a separate implementation and is not affiliated with or endorsed by NovaTrace. See the local `LICENSE` file.
